@@ -1,0 +1,1181 @@
+=== prospero-ctrl.exe - ALL UTF-16LE STRINGS ===
+Base: 0x140000000
+================================================================================
+
+    seg000 | 0x4C98 | len=  26 | }Ȋ約ā਀ԂɽȊЎͽ⨊      甃Nᬀ؊弬⬨
+    seg000 | 0x4CD0 | len=  10 | {؊{漊,਀䜬⴨
+    seg000 | 0xCD08 | len=  41 | }Ȋ約ȁ਀ԂɽȊЎͽȊԎѽȊ؎սȊ܎ٽȊࠎݽ⨊      甃ᬀ؊씹
+    seg000 | 0x14766 | len=  29 | }ȊᨎŽ⨊      甃µᬀ؊ꬹ⠀+਀笂˨਀笆˨਀Ɐ
+    seg000 | 0x15094 | len=   6 | {ጊመ┘뱱
+    seg000 | 0x186EC | len=  31 |  樀潚໹؀⠂֏؀ԓԑ⡰͌਀ိԑ⡰͌਀ଭᐫᘉ⬆ऋ 
+    seg000 | 0x19B56 | len=  14 |  开̬⬗ᘁ良І͐㍯  
+    seg000 | 0x19B88 | len=  14 |  @开̬⬗ᘁ衯І͐㍯ 耀
+    seg000 | 0x19C58 | len=  34 |  开̬⬗ᘁ鵯І͐㍯Ḇⱟᜃī漖ࢬ؀倄漃༳؀弗̬⬗ᘁ꽯І͐㍯ 
+    seg000 | 0x19F76 | len= 303 | }Єѐ潐࢜؀笂̋Ѐ鱯︆ᘁǾŽЄѐ潐ࢥ؀笂̋Ѐꕯ︆ᘁǾﹽЄѐ潐ࢨ؀笂̋Ѐꡯ︆ᘁǾｽЄѐ潐ࢫ؀笂̋Ѐ꭯︆ᘁǾɽЄѐ潐ࢮ؀笂̋Ѐ깯︆ᘁǾͽЄѐ潐ࢱ؀笂̋Ѐ녯︆ᘁǾѽЄѐ潐ࢴ؀笂̋Ѐ둯︆ᘁǾսЄѐ潐ࢷ؀笂̋Ѐ띯︆ᘁǾٽЄѐ潐ࢺ؀笂̋Ѐ멯︆ᘁǾݽЄѐ潐ࢽ؀笂̋Ѐ뵯︆ᘁǾࡽЄѐ潐ࣀ؀笂̋Ѐ쁯︆ᘁǾॽЄѐ潐ࣃ؀笂̋Ѐ썯︆ᘁǾ੽Єѐ潐ࣆ؀笂̋Ѐ왯︆ᘁǾ୽Єѐ潐࣌؀笂̋Ѐ챯︆ᘁǾൽЄ潐ࣉ؀쥯Ȋ୻漄ࣉ؀쥯︊ᘁǾܓܑ괺ᘀࠓ鈸Ѐ潐ࣉ؀ࠑ쩯漊ࡵ؀쭯ጊᄉⴇᄥȉ୻漄ࣉ؀ࠑ쩯漊ࡵ؀쭯︊ᘁǾī጗ᄇⴇб潐ࣉ؀ࠑ쩯漊ࡳ؀笂̋Ѐ쥯ᄆ漈ϊ਀獯︆ᘁǾī጗ᄇ㨇Ġ
+    seg000 | 0x1AF06 | len=   4 | rµٰ㢌
+    seg000 | 0x1BCE2 | len=   9 | oܑ̊В꠨㠆×
+    seg000 | 0x1BD0E | len=   9 | o̊ࠑВꜨ㠆«
+    seg000 | 0x1BD76 | len= 118 | o܊쥯漆ω਀ऑፙᄊⰉᄔⰊܐ쥯ᘆऑů⬊Ț⽻ⴄᄒ᠊ല漇ࣉ؀᜖ůȊ紇̯Ѐ܃В꘨猆࡫؀ᄥ漄ࡢ؀橯ጆᄅ踅ᩩፘȆ⭻ᄄ漆͙਀笂̫Ѐԑ彯Ȋ⭻漄͠਀笂̰Ѐ謹 ˿ほⴄȕ⠖ګ؀紟ਮ㽲È⡰Ν਀৞Ȧꤨ︆ȚほⰄ爌ꢲ瀀鴨⬊爚죊瀀笂̮Ѐ람
+    seg000 | 0x1BEBC | len=  11 |   怀܋漃ࢇ؀̭⬖ 䀀
+    seg000 | 0x1BEE2 | len=  35 |  怀܋漃ࢍ؀̭⬖ἂ怐܋漃࢐؀̭⬖ἂ怠܋漃࢓؀̭⬖ἂ恀܋漃࢖؀̭⬖ 
+    seg000 | 0x1BF56 | len=  11 |  怀܋漃࢜؀̭⬖ ࠀ
+    seg000 | 0x1BF7C | len=  11 |  怀܋漃ࢢ؀̭⬖ Ȁ
+    seg000 | 0x1C348 | len=  99 | 8ሀ⠂͒਀爥ꫪ瀀䰨Ⰺ؎漥ဪ؀怚⭯┆ª⡰͌਀ฬ┆⩯ᜆ潠ါ؀爥ꬄ瀀䰨Ⰺ؎漥ဪ؀怞⭯┆ၲ«⡰͌਀ฬ┆⩯᠆潠ါ؀爥ꬠ瀀䰨Ⰺ؏漥ဪ؀䀟潠ါ؀爥ꬬ瀀䰨Ⰺ؏漥ဪ؀ဟ潠ါ؀爥ꬺ瀀䰨Ⰺؒ漥ဪ؀耠
+    seg000 | 0x1C5C6 | len= 422 |  ଀贇 Āࠌ἖鵻ഗ጗Ȅⱻ漄ϼ਀૑ईᜥ൘鴆܉ల᠇୚Ȓ⠇⬀ἆ㍻ᄆᜄፘ؄紟ਲ਼Б夗ГБബ笂̬ЀﵯⰊʴⱻ漄Ͻ਀ବ慲Ì獰ά਀ͺ猈Ϋ਀ᝑＪ  笂̬Ѐﱯ턊؊ਟᄮἆ⸍،‟ܮἆ︉⬁ᜁ笂̬ЀﵯᘊǾⵟˋⱻ漄Ͻ਀ฬⰃ爋쳋瀀䁳稊⨆       앳┊睳漆ψ਀ᘥ쩯猊φ਀癯⨆       ᜂ⵽Ȅ儨
+⨆ ᜂぽ⨄            笂̱ЀＪ    ̂ㅽ⨄    笂̲ЀＪ    ̂㉽⨄    ⠂*਀̂뀨Ȇ⠄ڲ؀Ｊ     爄촷瀀⠂گ؀䴨ᜊ཯Ⰺ̜㭲Íɰ꼨爆쵥瀀舨猊ଋ؀Ѻ㝲Íɰ꼨爆쵷瀀舨ᜊၯⰊհȄ꼨漆͋਀堘ᅯ儊⠂ڱ؀ᘊ⬋ؒ騇倅ረⰆᜂܪ堗܋踆㉩Ϩ贛Āᘥ筲Íꉰᜥ⠂گ؀▢爘춥瀀▢ԙꉐᨥ땲Íꉰረ猊ଋ؀պ啾儊⨖  贛Āᘥ㝲Íꉰᜥ⠂گ؀▢爘춹瀀▢爙춿瀀⠂ڱ؀ጨꈊᨥ깲¨ꉰረ⨊        썲Í⩰     乾⨄     笂̳ЀＪ    ̂㍽⨄    Í⩰     ⨘       ᠃㩳
+ਆ漃ᇪ؀텵᠂漂໪؀૞Ⰶ؆ᙯ
+    seg000 | 0x1DC20 | len= 515 | rí⩰     ⠂*਀Ｊ    䝳 耆͋ЀＪ          牲í⩰     色í⩰     ⠂*਀Ｊ    䭳 耆͌ЀＪ          í⩰     í⩰     ⠂*਀Ｊ    佳 耆͍ЀＪ          屲î⩰     汲î⩰     ⠂*਀Ｊ    即 耆͎ЀＪ          뉲î⩰     쁲î⩰     ⠂*਀Ｊ    坳 耆͏ЀＪ          î⩰     î⩰     ⠂*਀Ｊ    孳 耆͐ЀＪ          ቲï⩰     Ⱳï⩰     ⠂*਀Ｊ    彳 耆͑ЀＪ          籲ï⩰     豲ï⩰     ⠂*਀Ｊ    捳 耆͒ЀＪ          푲ï⩰     ï⩰     ⠂*਀Ｊ    杳 耆͓ЀＪ          ⹲ð⩰     䁲ð⩰     ⠂*਀Ｊ    歳 耆͔ЀＪ          끲ð⩰     빲ð⩰     ⠂*਀Ｊ    潳 耆͕ЀＪ          ɲñ⩰     ᙲñ⩰     ⠂*਀Ｊ    獳 耆͖ЀＪ          䁲ñ⩰     偾⨄     ⨘       呲ñ⩰     ᠂㩳
+ਆ漂ᇅ؀૞Ⰶ؆ᙯ
+    seg000 | 0x2BE6C | len=  85 | oᄆ⠄ൣ؀Б㵲Ƌ潰ם਀☬漉ሂ؀ḭБ㵲Ƌ潰ל਀ᄦ爄謽瀁酲Ƌ潰ͤ਀爇计瀁Б摯܊띲Ƌٰ쉻
+漄ᇍ؀笆ூЀ휨
+漆ͤ਀笆ூЀ푯ጆ܅핲Ƌ獰͢਀爥诡瀁ԑ땯谆˱Ȁ摯漊ͤ਀૞Ⰸࠆᙯ
+    seg000 | 0x2CC4E | len=   6 |  樀๚ Ѐ
+    seg000 | 0x2EE02 | len=  19 | }⨄    ƴ⩰     漂੏؀Ш
+    seg000 | 0x30CDC | len= 105 | o
+漆ዒ؀܄ɯ
+漆ዔ؀甄ʢȀᄬ琄ʢȀ漇ഄ؀홯ฆȉ؎̄콯吆ऎᙊϾＪ⠂ฐ؀ᄨਆ爆쳞瀁穯Ⰺؒ贗 Āᘥ⸟澝ͼ਀؊贗 Āᘥ⼟澝ͼ਀Ｊ ⠂*਀Ｊ            Ｊ       ᠫȏ퐨̊꙯ਆⰆȇ漆ഝ؀ Ϩ
+    seg000 | 0x34C8C | len=   7 |  ÿ开܋ਬ 
+    seg000 | 0x34D32 | len=  24 | s ⨊    縂ౌЀⴥ☗Ȿ︄Ⰶ猆܁਀耥ౌЀ稨
+    seg000 | 0x35C16 | len=  80 | (ఆȒ✨ 漊ᄒ؀⠂෻؀鄨ⴊᄒȈﬨ
+⠆͡਀๯Ȇ廊
+⠆Α਀ርࠑ⠂෹؀愨漊ᄈ؀⠂෽؀鄨ⴊᄒȈﴨ
+⠆͡਀ၯȆبጆሄ⠄׬਀⤬ࠑ佴Ȃبጆሄ⠄׮਀ 樀⁚Ѐ
+    .strings | 0x41000 | len=  31 | {{ Send = {0}, Receive = {1} }}
+    .strings | 0x41040 | len=  17 | {{ Write = {0} }}
+    .strings | 0x41064 | len=  28 | {{ IPv4 = {0}, IPv6 = {1} }}
+    .strings | 0x4109E | len= 144 | {{ Name = {0}, Description = {1}, NetworkInterfaceType = {2}, Addresses = {3}, OperationalStatus = {4}, Speed = {5}, AdvancedProperties = {6} }}
+    .strings | 0x411C0 | len= 168 | {{ PrimaryDNS = {0}, SecondaryDNS = {1}, LibraryMinimumFreeMemory = {2}, LibraryCurrentFreeMemory = {3}, KernelMinimumFreeMemory = {4}, KernelCurrentFreeMemory = {5} }}
+    .strings | 0x41312 | len=  37 | {{ Status = {0}, Description = {1} }}
+    .strings | 0x4135E | len=  58 | {{ Status = {0}, Description = {1}, InternalError = {2} }}
+    .strings | 0x413D4 | len= 110 | {{ TitleId = {0}, Type = {1}, TitleName = {2}, Version = {3}, Platform = {4}, ContentId = {5}, Status = {6} }}
+    .strings | 0x414B2 | len=  94 | {{ TitleId = {0}, Type = {1}, TitleName = {2}, Version = {3}, ContentId = {4}, Status = {5} }}
+    .strings | 0x41570 | len=  28 | {{ Path = {0}, Size = {1} }}
+    .strings | 0x415AA | len=  65 | {{ TitleId = {0}, Title = {1}, Version = {2}, SdkVersion = {3} }}
+    .strings | 0x4162E | len=  28 | {{ Start = {0}, End = {1} }}
+[!] .strings | 0x41668 | len=  43 | {{ HostName = {0}, ConnectionState = {1} }}
+    .strings | 0x416C0 | len=  93 | {{ Address = {0}, SubnetMask = {1}, HostName = {2}, Flags = {3}, DebugDefaultGateway = {4} }}
+    .strings | 0x4177C | len=  19 | {{ Process = {0} }}
+    .strings | 0x417A4 | len=  55 | {{ Id = {0}, ParentPid = {1}, Name = {2}, Path = {3} }}
+    .strings | 0x41814 | len=  33 | {{ User = {0}, Protocols = {1} }}
+    .strings | 0x41858 | len=  38 | {{ Protocol = {0}, Registered = {1} }}
+    .strings | 0x418A6 | len= 108 | {{ TotalCapacity = {0}, AllocatedSize = {1}, ReservedSize = {2}, GarbageSize = {3}, M2StorageStatus = {4} }}
+    .strings | 0x41980 | len= 157 | {{ Path = {0}, OriginalSize = {1}, CompressedSize = {2}, CompressionType = {3}, ModificationTime = {4}, Hash = {5}, NodeType = {6}, CompressionRatio = {7} }}
+    .strings | 0x41ABC | len= 282 | {{ DirectMemoryTotal = {0}, FlexibleMemoryTotal = {1}, FlexibleMemoryAvailable = {2}, CpuPageTableTotal = {3}, CpuPageTableAvailable = {4}, GpuPageTableTotal = {5}, GpuPageTableAvailable = {6}, AmmPageTableTotal = {7}, AmmPageTableAvailable = {8}, AmmPageTableHighWatermark = {9} }}
+    .strings | 0x41CF2 | len= 152 | {{ CommandBufferType = {0}, Location = {1}, Priority = {2}, SubmitId = {3}, Offset = {4}, ErrorCode = {5}, ErrorInfo = {6}, Start = {7}, Opcode = {8} }}
+    .strings | 0x41E24 | len= 378 | {{ Name = {0}, RBP = {1}, RIP = {2}, RSP = {3}, StopReason = {4}, State = {5}, StackAddress = {6}, StackSize = {7}, Priority = {8}, ExitCode = {9}, BranchTo = {10}, BranchFrom = {11}, AffinityMask = {12}, LastCPU = {13}, Flags = {14}, CurrentPTC = {15}, RunTicksKernelMode = {16}, RunTicksUserMode = {17}, ContextSwitchCount = {18}, ExtendedLbrInfo = {19}, WaitObjects = {20} }}
+    .strings | 0x4211A | len=  60 | {{ Attributes = {0}, BaseAddress = {1}, SegmentSize = {2} }}
+    .strings | 0x42194 | len= 264 | {{ Id = {0}, Name = {1}, LoadPath = {2}, OriginalFilename = {3}, SdkVersion = {4}, Version = {5}, Type = {6}, InitFnAddress = {7}, FiniFnAddress = {8}, ReferenceCount = {9}, Status = {10}, Flags = {11}, TlsIndex = {12}, NativePlatform = {13}, SegmentInfo = {14} }}
+    .strings | 0x423A6 | len=  53 | {{ Id = {0}, Name = {1}, Stack = {2}, Parent = {3} }}
+    .strings | 0x42412 | len= 141 | {{ BadAddress = {0}, Offset = {1}, ChunkBegin = {2}, ChunkSize = {3}, AccessType = {4}, AllocationType = {5}, UserRequestedAlignment = {6} }}
+    .strings | 0x4252E | len= 120 | {{ Address = {0}, AllocationThread = {1}, FreeThread = {2}, AllocationStack = {3}, FreeStack = {4}, ChunkAccess = {5} }}
+    .strings | 0x42620 | len=  36 | {{ Score = {0}, Description = {1} }}
+    .strings | 0x4266A | len=  91 | {{ ScarinessScore = {0}, ThreadId = {1}, SecondFreeStack = {2}, AddressDescription = {3} }}
+    .strings | 0x42722 | len= 126 | {{ ScarinessScore = {0}, ThreadId = {1}, FreeStack = {2}, AddressDescription = {3}, DeleteSize = {4}, DeleteAlignment = {5} }}
+    .strings | 0x42820 | len=  31 | {{ Address = {0}, Kind = {1} }}
+    .strings | 0x42860 | len=  43 | {{ Address = {0}, Size = {1}, Name = {2} }}
+    .strings | 0x428B8 | len=  97 | {{ Address = {0}, Thread = {1}, Offset = {2}, FramePc = {3}, AccessSize = {4}, Variables = {5} }}
+    .strings | 0x4297C | len= 166 | {{ Address = {0}, Size = {1}, SizeWithRedzone = {2}, Name = {3}, ModuleName = {4}, HasDynamicInit = {5}, SourceFileName = {6}, SourceLine = {7}, SourceColumn = {8} }}
+    .strings | 0x42ACA | len= 106 | {{ Address = {0}, Size = {1}, SizeWithRedzone = {2}, Name = {3}, ModuleName = {4}, HasDynamicInit = {5} }}
+    .strings | 0x42BA0 | len=  89 | {{ Address = {0}, Globals = {1}, RegistrationSites = {2}, AccessSize = {3}, Size = {4} }}
+    .strings | 0x42C54 | len=  42 | {{ AddressType = {0}, Description = {1} }}
+    .strings | 0x42CAA | len=  23 | {{ AddressType = {0} }}
+    .strings | 0x42CDA | len=  85 | {{ ScarinessScore = {0}, ThreadId = {1}, FreeStack = {2}, AddressDescription = {3} }}
+    .strings | 0x42D86 | len= 131 | {{ ScarinessScore = {0}, ThreadId = {1}, FreeStack = {2}, AddressDescription = {3}, AllocationType = {4}, DeallocationType = {5} }}
+    .strings | 0x42E8E | len=  81 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, AddressDescription = {3} }}
+    .strings | 0x42F32 | len= 155 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, Length1 = {3}, Length2 = {4}, AddressDescription1 = {5}, AddressDescription2 = {6}, Function = {7} }}
+    .strings | 0x4306A | len=  93 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, AddressDescription = {3}, Size = {4} }}
+    .strings | 0x43126 | len= 107 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, Begin = {3}, End = {4}, OldMid = {5}, NewMid = {6} }}
+    .strings | 0x431FE | len= 139 | {{ ScarinessScore = {0}, ThreadId = {1}, Pc = {2}, Bp = {3}, Sp = {4}, AddressDescription1 = {5}, AddressDescription2 = {6}, Stack = {7} }}
+    .strings | 0x43316 | len= 190 | {{ ScarinessScore = {0}, ThreadId = {1}, AddressDescription = {2}, Pc = {3}, Bp = {4}, Sp = {5}, AccessSize = {6}, BugDescription = {7}, IsWrite = {8}, ShadowByteValue = {9}, Stack = {10} }}
+    .strings | 0x43494 | len=  80 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, Count = {3}, Size = {4} }}
+    .strings | 0x43536 | len=  72 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, Alignment = {3} }}
+    .strings | 0x435C8 | len=  84 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, Size = {3}, Alignment = {4} }}
+    .strings | 0x43672 | len= 103 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, UserSize = {3}, TotalSize = {4}, MaxSize = {5} }}
+    .strings | 0x43742 | len=  76 | {{ ScarinessScore = {0}, ThreadId = {1}, Stack = {2}, RequestedSize = {3} }}
+    .strings | 0x437DC | len=  81 | {{ Error = {0}, ShadowOffset = {1}, ShadowGranularity = {2}, Description = {3} }}
+    .strings | 0x43880 | len= 389 | {{ Id = {0}, Name = {1}, RBP = {2}, RIP = {3}, RSP = {4}, StopReason = {5}, State = {6}, StackAddress = {7}, StackSize = {8}, Priority = {9}, ExitCode = {10}, BranchTo = {11}, BranchFrom = {12}, AffinityMask = {13}, LastCPU = {14}, Flags = {15}, CurrentPTC = {16}, RunTicksKernelMode = {17}, RunTicksUserMode = {18}, ContextSwitchCount = {19}, ExtendedLbrInfo = {20}, WaitObjects = {21} }}
+    .strings | 0x43B8C | len=  32 | {{ Category = {0}, Code = {1} }}
+    .strings | 0x43BCE | len=  38 | {{ TitleId = {0}, Fingerprint = {1} }}
+    .strings | 0x43C1C | len= 117 | {{ FileDescriptor = {0}, Attributes = {1}, Flags = {2}, Mode = {3}, FilePosition = {4}, FileSize = {5}, Path = {6} }}
+    .strings | 0x43D08 | len= 140 | {{ Start = {0}, End = {1}, Offset = {2}, Protection = {3}, Type = {4}, Flags = {5}, ResidentSize = {6}, Name = {7}, TwoMiBPageCount = {8} }}
+    .strings | 0x43E22 | len=  42 | {{ ProcessId = {0}, VirtualMemory = {1} }}
+    .strings | 0x43E78 | len= 180 | {{ Start = {0}, End = {1}, Offset = {2}, Protection = {3}, Type = {4}, Flags = {5}, ResidentSize = {6}, Name = {7}, TwoMiBPageCount = {8}, AmmGpuMaskId = {9}, DmemSpaceId = {10} }}
+    .strings | 0x43FE2 | len=  99 | {{ Gtsc = {0}, FreqCoreOs = {1}, FreqCoreGame = {2}, FreqGfxEffective = {3}, FreqGfxTarget = {4} }}
+    .strings | 0x440AA | len=  19 | {{ Barrier = {0} }}
+    .strings | 0x440D2 | len=  82 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, Count = {4}, Waiters = {5} }}
+    .strings | 0x44178 | len=  29 | {{ ConditionVariable = {0} }}
+    .strings | 0x441B4 | len=  69 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, Waiters = {4} }}
+    .strings | 0x44240 | len=  21 | {{ EventFlag = {0} }}
+    .strings | 0x4426C | len= 134 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, Bitmap = {4}, Attributes = {5}, Waiters = {6}, RefCount = {7}, ProcessId = {8} }}
+    .strings | 0x4437A | len=  22 | {{ EventQueue = {0} }}
+    .strings | 0x443A8 | len=  54 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3} }}
+    .strings | 0x44416 | len=  17 | {{ Mutex = {0} }}
+    .strings | 0x4443A | len= 156 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, AttributeProtocol = {4}, AttributeType = {5}, Ceiling = {6}, Owner = {7}, Count = {8}, Waiters = {9} }}
+    .strings | 0x44574 | len=  25 | {{ ReadWriteLock = {0} }}
+    .strings | 0x445A8 | len= 141 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, Attributes = {4}, Owner = {5}, ReadWaiters = {6}, WriteWaiters = {7}, ReadLocks = {8} }}
+    .strings | 0x446C4 | len=  21 | {{ Semaphore = {0} }}
+    .strings | 0x446F0 | len= 174 | {{ KernelId = {0}, Id = {1}, Name = {2}, Type = {3}, Count = {4}, Attributes = {5}, InitialValue = {6}, MaximumValue = {7}, Waiters = {8}, RefCount = {9}, ProcessId = {10} }}
+    .strings | 0x4484E | len=  32 | {{ UltConditionVariable = {0} }}
+    .strings | 0x44890 | len=  72 | {{ KernelId = {0}, Id = {1}, Name = {2}, MutexId = {3}, Waiters = {4} }}
+    .strings | 0x44922 | len=  20 | {{ UltMutex = {0} }}
+    .strings | 0x4494C | len= 147 | {{ KernelId = {0}, Id = {1}, Name = {2}, WaitQueueResourcePoolId = {3}, OwnerId = {4}, Attributes = {5}, RecursiveLockCount = {6}, Waiters = {7} }}
+    .strings | 0x44A74 | len=  36 | {{ UltQueueDataResourcePool = {0} }}
+    .strings | 0x44ABE | len= 171 | {{ KernelId = {0}, Id = {1}, Name = {2}, WaitQueueResourcePoolId = {3}, DataSize = {4}, NumData = {5}, MaxNumData = {6}, NumQueueObjects = {7}, MaxNumQueueObjects = {8} }}
+    .strings | 0x44C16 | len=  20 | {{ UltQueue = {0} }}
+    .strings | 0x44C40 | len= 150 | {{ KernelId = {0}, Id = {1}, Name = {2}, WaitQueueResourcePoolId = {3}, QueueDataResourcePoolId = {4}, DataSize = {5}, NumData = {6}, Waiters = {7} }}
+    .strings | 0x44D6E | len=  28 | {{ UltReadWriteLock = {0} }}
+    .strings | 0x44DA8 | len= 167 | {{ KernelId = {0}, Id = {1}, Name = {2}, WaitQueueResourcePoolId = {3}, LockStatus = {4}, NumLockingReaders = {5}, WriteOwner = {6}, Operations = {7}, Waiters = {8} }}
+    .strings | 0x44EF8 | len=  24 | {{ UltSemaphore = {0} }}
+    .strings | 0x44F2A | len= 115 | {{ KernelId = {0}, Id = {1}, Name = {2}, WaitQueueResourcePoolId = {3}, NumCurrentResources = {4}, Waiters = {5} }}
+    .strings | 0x45012 | len=  36 | {{ UltWaitQueueResourcePool = {0} }}
+    .strings | 0x4505C | len= 132 | {{ KernelId = {0}, Id = {1}, Name = {2}, NumResources = {3}, MaxNumResources = {4}, NumSyncObjects = {5}, MaxNumSyncObjects = {6} }}
+    .strings | 0x45166 | len=  17 | {{ Fiber = {0} }}
+    .strings | 0x4518A | len= 292 | {{ Name = {0}, FiberId = {1}, WorkerThreadId = {2}, UltId = {3}, Entry = {4}, EntryArg = {5}, AddressContext = {6}, SizeContext = {7}, RSP = {8}, RBP = {9}, RBX = {10}, R12 = {11}, R13 = {12}, R14 = {13}, R15 = {14}, FpuControlWord = {15}, MXCSR = {16}, ExecutionOrder = {17}, State = {18} }}
+    .strings | 0x453D4 | len=  22 | {{ UltRuntime = {0} }}
+    .strings | 0x45402 | len= 106 | {{ Name = {0}, Id = {1}, MaxUserLevelThreads = {2}, OneShotThreadStackSize = {3}, WorkerThreadIds = {4} }}
+    .strings | 0x454D8 | len=  15 | {{ Ult = {0} }}
+    .strings | 0x454F8 | len=  43 | {{ Runtime = {0}, UserLevelThreads = {1} }}
+    .strings | 0x45550 | len=  27 | {{ UserLevelThread = {0} }}
+    .strings | 0x45588 | len= 124 | {{ Name = {0}, UltId = {1}, Attributes = {2}, Entry = {3}, EntryArg = {4}, ExitStatus = {5}, FiberInfo = {6}, State = {7} }}
+    .strings | 0x45682 | len=  22 | {{ JobManager = {0} }}
+    .strings | 0x456B0 | len= 295 | {{ Id = {0}, MemoryBlockAddress = {1}, MemoryBlockSize = {2}, PersistentThreadCount = {3}, WorkerThreadCount = {4}, ThreadSuspendTimeout = {5}, MaxSequenceCount = {6}, SequenceCount = {7}, MaxUnifiedSequenceCount = {8}, UnifiedSequenceCount = {9}, ComputeQueueMask = {10}, SequenceInfo = {11} }}
+    .strings | 0x45900 | len=  30 | {{ JobManagerSequence = {0} }}
+    .strings | 0x4593E | len= 410 | {{ Id = {0}, Index = {1}, Name = {2}, Priority = {3}, Type = {4}, State = {5}, SemaphoreId = {6}, ComputePipeId = {7}, ComputeQueueId = {8}, VQueueId = {9}, InFlightJobCount = {10}, InFlightDispatchCount = {11}, InFlightBarrierCount = {12}, InFlightWaitCount = {13}, MaxInFlightJobCount = {14}, MaxInFlightDispatchCount = {15}, MaxInFlightBarrierCount = {16}, MaxInFlightWaitCount = {17}, SectionInfo = {18} }}
+    .strings | 0x45C74 | len=  29 | {{ JobManagerSection = {0} }}
+    .strings | 0x45CB0 | len=  73 | {{ Name = {0}, NumDispatches = {1}, SyncType = {2}, SectionItems = {3} }}
+    .strings | 0x45D44 | len=  30 | {{ JobManagerDispatch = {0} }}
+    .strings | 0x45D82 | len= 190 | {{ Name = {0}, Type = {1}, State = {2}, Entry = {3}, EntryArg = {4}, NumReadyJobs = {5}, NumRunningJobs = {6}, NumCompletedJobs = {7}, DispatchId = {8}, IndirectArgs = {9}, AuxInfo = {10} }}
+    .strings | 0x45F00 | len=  37 | {{ JobManagerComputeDispatch = {0} }}
+    .strings | 0x45F4C | len=  64 | {{ ThreadGroupX = {0}, ThreadGroupY = {1}, ThreadGroupZ = {2} }}
+    .strings | 0x45FCE | len=  33 | {{ JobManagerCpuDispatch = {0} }}
+    .strings | 0x46012 | len=  20 | {{ JobCount = {0} }}
+    .strings | 0x4603C | len=  29 | {{ JobManagerBarrier = {0} }}
+    .strings | 0x46078 | len=   3 | { }
+    .strings | 0x46080 | len=  26 | {{ JobManagerWait = {0} }}
+    .strings | 0x460B6 | len=  26 | {{ CallerThreadId = {0} }}
+    .strings | 0x460EC | len= 106 | {{ TitleId = {0}, Type = {1}, TitleName = {2}, Version = {3}, Patch = {4}, ContentId = {5}, Flags = {6} }}
+    .strings | 0x461C2 | len=  94 | {{ Slot = {0}, SlotStatus = {1}, BuildInfo = {2}, Date = {3}, Patch = {4}, LinkSlotID = {5} }}
+    .strings | 0x46280 | len=  57 | {{ TitleId = {0}, Flags = {1}, SaveDataDirectory = {2} }}
+    .strings | 0x462F4 | len=  35 | {{ Start = {0}, BufferSize = {1} }}
+    .strings | 0x4633C | len=  49 | {{ Priority = {0}, Offset = {1}, Buffers = {2} }}
+    .strings | 0x463A0 | len=  45 | {{ Id = {0}, Start = {1}, BufferSize = {2} }}
+    .strings | 0x463FC | len=  39 | {{ ChunkId = {0}, CurrentLocus = {1} }}
+    .strings | 0x4644C | len=  41 | {{ ChunkId = {0}, RequestedLocus = {1} }}
+    .strings | 0x464A0 | len=  74 | {{ LanguageMask = {0}, ScenarioMask = {1}, Status = {2}, ToDoList = {3} }}
+    .strings | 0x46536 | len= 105 | {{ Name = {0}, TitleId = {1}, Id = {2}, State = {3}, Processes = {4}, TitleFlags = {5}, Category = {6} }}
+    .strings | 0x4660A | len=  15 | {{ PID = {0} }}
+[!] .strings | 0x4662A | len=  93 | {{ Availability = {0}, ConnectionState = {1}, CurrentOwner = {2}, LoadedApplications = {3} }}
+    .strings | 0x466E6 | len=  14 | {{ Id = {0} }}
+    .strings | 0x46704 | len=  96 | {{ BroadcastAddress = {0}, DestinationAddress = {1}, LocalAddress = {2}, NetmaskAddress = {3} }}
+    .strings | 0x467C6 | len= 172 | {{ AllBytes = {0}, AllPackets = {1}, BroadcastBytes = {2}, BroadcastPackets = {3}, DroppedPackets = {4}, ErrorPackets = {5}, MulticastBytes = {6}, MulticastPackets = {7} }}
+    .strings | 0x46920 | len=  44 | {{ TxStatistics = {0}, RxStatistics = {1} }}
+    .strings | 0x4697A | len=  57 | {{ Flags = {0}, LocalAddress = {1}, PrefixLength = {2} }}
+    .strings | 0x469EE | len= 494 | {{ AutoIPAddresses = {0}, CurrentDownloadSpeed = {1}, CurrentUploadSpeed = {2}, DestinationInterfaceIndex = {3}, DestinationInterfaceName = {4}, DriverStatistics = {5}, EmulatorStatistics = {6}, Flags = {7}, InterfaceAddresses = {8}, InterfaceIndex = {9}, InterfaceName = {10}, LinkLocalIPv6Addresses = {11}, LinkStatus = {12}, MacAddress = {13}, MaximumDownloadSpeed = {14}, MaximumUploadSpeed = {15}, MaxMTU = {16}, MTU = {17}, NormalIPv6Addresses = {18}, TotalUseTimer = {19}, Type = {20} }}
+    .strings | 0x46DCC | len= 592 | {{ Name = {0}, ProcessId = {1}, SocketId = {2}, SocketType = {3}, Policy = {4}, Priority = {5}, RecvQueueLength = {6}, SendQueueLength = {7}, LocalAddress = {8}, RemoteAddress = {9}, LocalPort = {10}, RemotePort = {11}, LocalVirtualPort = {12}, RemoteVirtualPort = {13}, State = {14}, Flags = {15}, CurrentUploadSpeed = {16}, CurrentDownloadSpeed = {17}, MaximumUploadSpeed = {18}, MaximumDownloadSpeed = {19}, BandwidthControlledUploadSpeed = {20}, BandwidthControlledDownloadSpeed = {21}, RecvBufferSize = {22}, SendBufferSize = {23}, DroppedSendPackets = {24}, DroppedRecvPackets = {25} }}
+    .strings | 0x4726E | len=  45 | {{ Name = {0}, Pid = {1}, References = {2} }}
+    .strings | 0x472CA | len= 195 | {{ Name = {0}, MountStatus = {1}, FileCount = {2}, UsedSize = {3}, DataSize = {4}, GarbageSize = {5}, Type = {6}, Flags = {7}, DisplayName = {8}, UncompressedSize = {9}, MountReferences = {10} }}
+    .strings | 0x47452 | len= 207 | {{ Name = {0}, MountStatus = {1}, FileCount = {2}, MinSize = {3}, MaxSize = {4}, UsedSize = {5}, DataSize = {6}, GarbageSize = {7}, Type = {8}, Flags = {9}, UncompressedSize = {10}, MountReferences = {11} }}
+    .strings | 0x475F2 | len= 295 | {{ Name = {0}, MountStatus = {1}, PackageSize = {2}, FileCount = {3}, Mode = {4}, TotalSize = {5}, UsedSize = {6}, MinDataSize = {7}, MaxDataSize = {8}, GarbageSize = {9}, TotalMetadataSize = {10}, UsedMetadataSize = {11}, Type = {12}, Flags = {13}, DisplayName = {14}, MountReferences = {15} }}
+    .strings | 0x47842 | len= 144 | {{ TotalCapacity = {0}, FreeSize = {1}, PciVendorId = {2}, PciSubVendorId = {3}, SerialNumber = {4}, ModelNumber = {5}, FirmwareVersion = {6} }}
+    .strings | 0x47964 | len=   4 | info
+    .strings | 0x4796E | len= 146 | Displays detailed information about the given application. <application> may be either a Title ID, Application ID, Application Name or Process ID.
+    .strings | 0x47A94 | len=  37 | Unable to find a matching application
+    .strings | 0x47AE0 | len=   9 | .ps5ctrlp
+    .strings | 0x47AF4 | len=  41 | [INFO]: Writing controller input to "{0}"
+    .strings | 0x47B48 | len=  57 | [INFO]: Non-standard file extension, expected ".ps5ctrlp"
+    .strings | 0x47BBC | len=   3 | ALL
+    .strings | 0x47BC4 | len=  10 | CONTROLLER
+    .strings | 0x47BDA | len=   8 | KEYBOARD
+    .strings | 0x47BEC | len=   5 | MOUSE
+    .strings | 0x47BF8 | len=  24 | Failed to stop recording
+    .strings | 0x47C2A | len=  40 | Failed to unadvise for controller events
+    .strings | 0x47C7C | len=  39 | [ERROR]: Controller stream disconnected
+    .strings | 0x47CCC | len=   7 | cp-dump
+    .strings | 0x47CDC | len=  81 | Generate a Communication Processor (CP) log, and write it to the specified <file>
+    .strings | 0x47D80 | len=  14 | workspace-dump
+    .strings | 0x47D9E | len= 325 | Trigger a diagnostic dump file for the currently mounted, or most recently mounted Workspace. The target will automatically reboot afterwards.  If the setting "Keep Corefiles" is not set no dump file will be created.  If "Enable System Crash Reporting" is set the dump file may be uploaded to SIE from the System Software UI.
+    .strings | 0x4802A | len=  21 | workspace-performance
+[!] .strings | 0x48056 | len= 300 | Test workspace performance. Specifying NETWORK will measure the host's network send/receive speed. Specifying WORKSPACE will test the target's write speed to a dedicated workspace. Specifying MIRROR will test the target's write speed to a system managed workspace. Specifying FULL will run all tests.
+    .strings | 0x482B0 | len=  18 | Network Interfaces
+    .strings | 0x482D6 | len=   7 | NETWORK
+    .strings | 0x482E6 | len=   4 | FULL
+    .strings | 0x482F0 | len=  40 | Testing Host Network Send Performance...
+    .strings | 0x48342 | len=  43 | Testing Host Network Receive Performance...
+    .strings | 0x4839A | len=   7 | Network
+    .strings | 0x483AA | len=   9 | WORKSPACE
+    .strings | 0x483BE | len=  59 | Testing Dedicated Workspace Write Performance (internal)...
+    .strings | 0x48436 | len=   9 | Workspace
+    .strings | 0x4844A | len=  58 | Testing Dedicated Workspace Write Performance (M.2 SSD)...
+    .strings | 0x484C0 | len=  12 | Workspace_M2
+    .strings | 0x484DA | len=   6 | MIRROR
+    .strings | 0x484E8 | len=  64 | Testing System Managed Workspace Write Performance (internal)...
+    .strings | 0x4856A | len=   6 | Mirror
+    .strings | 0x48578 | len=  77 | SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}
+    .strings | 0x48614 | len=   8 | [0-9]{4}
+    .strings | 0x48626 | len=  16 | NetCfgInstanceId
+    .strings | 0x4864C | len=  12 | {0:F3} GiB/s
+    .strings | 0x48666 | len=  12 | {0:F3} MiB/s
+    .strings | 0x48680 | len=  12 | {0:F3} KiB/s
+    .strings | 0x4869A | len=  11 | {0} Bytes/s
+    .strings | 0x486B2 | len=  11 | {0:F3} Gbps
+    .strings | 0x486CA | len=  11 | {0:F3} Mbps
+    .strings | 0x486E2 | len=  11 | {0:F3} Kbps
+    .strings | 0x486FA | len=   7 | {0} bps
+    .strings | 0x4870A | len=   9 | ip-config
+    .strings | 0x4871E | len= 129 | Displays information about available network interfaces or those specified by /interface, their current status and configuration.
+    .strings | 0x48822 | len=   8 | loopback
+    .strings | 0x48834 | len=   4 | eth0
+    .strings | 0x4883E | len=   4 | dbg0
+    .strings | 0x48848 | len=   5 | wlan0
+    .strings | 0x48854 | len=   5 | wlan1
+    .strings | 0x48860 | len=   5 | pppoe
+    .strings | 0x4886C | len=  19 | Unknown interface: 
+    .strings | 0x48894 | len=  29 | Requested network interface '
+    .strings | 0x488D0 | len=  16 | ' is unavailable
+    .strings | 0x488F2 | len=  41 | No network interface information received
+    .strings | 0x48946 | len=   6 | status
+    .strings | 0x48954 | len=  97 | Displays information about the network library status, including DNS resolution and memory usage.
+    .strings | 0x48A18 | len=  23 | extract-controller-data
+    .strings | 0x48A48 | len=  83 | Extracts controller data from the specified <dumpfile> and stores it in <outfile>. 
+    .strings | 0x48AF0 | len= 126 | /deadzone filters unwanted data for the controller analog sticks, the default is {0}, and may be any value between 0 and {1}. 
+    .strings | 0x48BEE | len=  50 | Overwrite existing files by specifying /overwrite.
+    .strings | 0x48C54 | len=  10 | pseudohost
+    .strings | 0x48C6A | len=   6 | File "
+    .strings | 0x48C78 | len=  65 | " already exists. Specify /overwrite to overwrite existing files.
+    .strings | 0x48CFC | len=  23 | Unable to create file: 
+    .strings | 0x48D2C | len=  34 | No controller data in process dump
+[!] .strings | 0x48D72 | len=   7 | sockets
+[!] .strings | 0x48D82 | len= 102 | Displays socket information for the specified <process>. <process> may be either a Process ID or Name.
+    .strings | 0x48E50 | len=  59 | Unable to select process. Please specify a process id/name.
+    .strings | 0x48EC8 | len=  22 | get-mirroring-progress
+    .strings | 0x48EF6 | len= 116 | Displays whether support for displaying host mirroring progress in the Windows Action Center is enabled or disabled.
+    .strings | 0x48FE0 | len=  17 | MirroringProgress
+    .strings | 0x49004 | len=   8 | Disabled
+    .strings | 0x49016 | len=   7 | Enabled
+    .strings | 0x49026 | len=  22 | set-mirroring-progress
+    .strings | 0x49054 | len=  97 | Enables/Disables support for for displaying host mirroring progress in the Windows Action Center.
+    .strings | 0x49118 | len=   6 | ENABLE
+    .strings | 0x49126 | len=   7 | DISABLE
+    .strings | 0x49136 | len=  56 | Invalid argument, expected either "enable" or "disable".
+    .strings | 0x491A8 | len=   3 | add
+    .strings | 0x491B0 | len= 641 | Adds the specified Target(s) to the target list. This is necessary for all subsequent operations which accept a /target argument. Hostnames or IP addresses may be specified for <target>.  The specified <target> will be validated against existing entries in Target Manager's list of targets. If any existing entries are inaccessible this can cause adding targets to take a long time.  If an extry exists that has the same MAC address as the target being added then the existing entry will have it's stored hostname/IP updated if either the new hostname/IP resolves to the same address as the existing hostname/IP or no open connections exist.
+    .strings | 0x496B4 | len=  40 | One or more hostnames must be specified!
+    .strings | 0x49706 | len=  20 | delete-all-passcodes
+    .strings | 0x49730 | len=  74 | Delete all the stored passcode fingerprints for mounting application data.
+    .strings | 0x497C6 | len=  15 | delete-passcode
+    .strings | 0x497E6 | len=  92 | Delete the stored passcode fingerprints for mounting the specified title's application data.
+    .strings | 0x498A0 | len=  24 | Suspending application: 
+    .strings | 0x498D6 | len=  22 | Resuming application: 
+    .strings | 0x49904 | len=  14 | list-passcodes
+    .strings | 0x49922 | len=  59 | List the stored passcode fingerprints for each application.
+    .strings | 0x4999A | len=   4 | list
+    .strings | 0x499A4 | len=  34 | Lists the debuggable applications.
+    .strings | 0x499EA | len=   6 | resume
+    .strings | 0x499F8 | len= 121 | Resume the specified application. <application> may be either a Title ID, Application ID, Application Name or Process ID.
+    .strings | 0x49AEC | len=  12 | set-passcode
+    .strings | 0x49B06 | len=  91 | Store the passcode fingerprint for mounting the application data of the specified Title ID.
+    .strings | 0x49BBE | len=   5 | start
+[!] .strings | 0x49BCA | len= 737 | Starts the installed application that has the specified Title ID. /args must be the final argument, and all values passed to /args will be treated as arguments for the launched application. If /elf is specified and elfPathFormat is either not specified or LOCAL, the ELF file on the host will be launched instead of eboot.bin from the installed package. If /elf is specified and elfPathFormat is PACKAGE, the ELF file from the installed package will be used instead of eboot.bin. If /executableOverlay is specified, all executable loads by the game process (e.g. sceSystemServiceLoadExec(), sceKernelLoadStartModule()) will be redirected to the specified host path instead of /app0/. Use /flexibleMemory to override flexible memory size.
+    .strings | 0x4A18E | len=   5 | LOCAL
+    .strings | 0x4A19A | len=   7 | PACKAGE
+    .strings | 0x4A1AA | len=   7 | suspend
+    .strings | 0x4A1BA | len= 123 | Suspends the specified application. <application> may be either a Title ID, Application ID, Application Name or Process ID.
+    .strings | 0x4A2B2 | len=   4 | kill
+    .strings | 0x4A2BC | len= 143 | Kills the application and all its associated processes. <application> may be either a Title ID, Application ID, Application Name or Process ID.
+    .strings | 0x4A3DC | len=   9 | m2-format
+    .strings | 0x4A3F0 | len= 170 | Asks the Target to format the M.2 SSD storage connected to the default or specified Target, with the given encryption key. The Target will reboot to process this request.
+    .strings | 0x4A546 | len=  33 | Failed to format M.2 SSD storage!
+    .strings | 0x4A58A | len=   8 | m2-mount
+    .strings | 0x4A59C | len= 169 | Asks the Target to mount the M.2 SSD storage connected to the default or specified Target, with the given encryption key. The Target will reboot to process this request.
+    .strings | 0x4A6F0 | len=  32 | Failed to mount M.2 SSD storage!
+    .strings | 0x4A732 | len=   9 | m2-status
+    .strings | 0x4A746 | len=  89 | Retrieve status information for the M.2 SSD connected to the default or specified Target.
+    .strings | 0x4A7FA | len=  25 | M.2 SSD is not connected.
+    .strings | 0x4A82E | len=  33 | M.2 SSD is mounted and available.
+    .strings | 0x4A872 | len=  69 | M.2 SSD is not formatted for PS5. It will be usable after formatting.
+    .strings | 0x4A8FE | len= 103 | The M.2 SSD was formatted by another Target. It can be used if mounted with the correct encryption key.
+    .strings | 0x4A9CE | len=  75 | File system on the M.2 SSD is corrupted. It may be usable after formatting.
+[!] .strings | 0x4AA66 | len= 145 | The M.2 SSD is not supported by PS5 (e.g. SATA, PCIe gen 3, performance quick acceptance check failure, etc.). Another M.2 SSD must be connected.
+    .strings | 0x4AB8A | len=  57 | The M.2 SSD is broken. Another M.2 SSD must be connected.
+    .strings | 0x4ABFE | len= 112 | The M.2 SSD was formatted in a higher version of system software and is not compatible with the current version.
+[!] .strings | 0x4ACE0 | len=  98 | The System Software cannot mount the M.2 SSD because of an internal error. Please contact support.
+    .strings | 0x4ADA6 | len=  15 | Unknown status.
+    .strings | 0x4ADC6 | len=  81 | List details about known user local accounts on the default or specified /target.
+    .strings | 0x4AE6A | len=  28 | # Waiting for log-in manager
+    .strings | 0x4AEA4 | len=   5 | login
+    .strings | 0x4AEB0 | len= 183 | Log-in the user local account specified by <user>. <user> may be either a user name, or a user ID on the default or specified /target. Up to 4 users may be logged in at the same time.
+    .strings | 0x4B020 | len=  26 | Waiting for log-in manager
+    .strings | 0x4B056 | len=   6 | logout
+    .strings | 0x4B064 | len= 135 | Log-out the user local account specified by <user>. <user> may be either a user name, or a user ID on the default or specified /target.
+    .strings | 0x4B174 | len=  12 | unmount-data
+    .strings | 0x4B18E | len=  70 | Unmounts the application data of the specified title from the host PC.
+    .strings | 0x4B21C | len=   5 | /args
+    .strings | 0x4B228 | len=  12 | get-hostexec
+    .strings | 0x4B242 | len= 120 | Displays whether support for launching a process on this host from a process running on a Target is enabled or disabled.
+    .strings | 0x4B334 | len=   8 | HostExec
+    .strings | 0x4B346 | len=  12 | set-hostexec
+    .strings | 0x4B360 | len=  97 | Enables/Disables support for launching a process on this host from a process running on a Target.
+    .strings | 0x4B424 | len=   3 | {0}
+    .strings | 0x4B42C | len=   7 | console
+    .strings | 0x4B43C | len=  58 | Displays the console output from the specified <dumpfile>.
+    .strings | 0x4B4B2 | len=  15 | capture-to-json
+    .strings | 0x4B4D2 | len= 158 | Converts a Controller Capture file to JSON. Specify /delta to enable delta mode, where only differences from the previous frame will be written to the output.
+    .strings | 0x4B610 | len=  31 | File header doesn't match with 
+    .strings | 0x4B650 | len=  59 | Incompatible file version ({0}). Max readable version : {1}
+    .strings | 0x4B6C8 | len=  13 | Converting...
+    .strings | 0x4B6EA | len=  14 | CtrlpData : [
+
+    .strings | 0x4B708 | len=  50 | Failed to read capture data - file may be corrupt.
+    .strings | 0x4B76E | len=  48 | Failed to read CTRLP data - file may be corrupt.
+    .strings | 0x4B7D0 | len=  47 | Input data is incomplete - file may be corrupt.
+    .strings | 0x4B842 | len=   9 | Cancelled
+    .strings | 0x4B856 | len=  59 | Conversion complete! {0} CTRLP events written to JSON file.
+    .strings | 0x4B8CE | len=  73 | [ERROR]: Cannot convert CTRLP data to JSON object - null IControllerData.
+    .strings | 0x4B962 | len=  23 | CtrlpControllerJsonData
+    .strings | 0x4B992 | len=  71 | [ERROR]: Cannot convert CTRLP data to JSON object - null IKeyboardData.
+    .strings | 0x4BA22 | len=  21 | CtrlpKeyboardJsonData
+    .strings | 0x4BA4E | len=   4 | None
+    .strings | 0x4BA58 | len=   4 | Caps
+    .strings | 0x4BA62 | len=   3 | Num
+    .strings | 0x4BA6A | len=   6 | Scroll
+    .strings | 0x4BA78 | len=   5 | L_Alt
+    .strings | 0x4BA84 | len=   6 | L_Ctrl
+    .strings | 0x4BA92 | len=   5 | L_Gui
+    .strings | 0x4BA9E | len=   7 | L_Shift
+    .strings | 0x4BAAE | len=   5 | R_Alt
+    .strings | 0x4BABA | len=   6 | R_Ctrl
+    .strings | 0x4BAC8 | len=   5 | R_Gui
+    .strings | 0x4BAD4 | len=   7 | R_Shift
+    .strings | 0x4BAEE | len=   3 | 0x0
+    .strings | 0x4BAF6 | len=  68 | [ERROR]: Cannot convert CTRLP data to JSON object - null IMouseData.
+    .strings | 0x4BB80 | len=  18 | CtrlpMouseJsonData
+    .strings | 0x4BBA6 | len=   8 | Button_1
+    .strings | 0x4BBB8 | len=   8 | Button_2
+    .strings | 0x4BBCA | len=   8 | Button_3
+    .strings | 0x4BBDC | len=   8 | Button_4
+    .strings | 0x4BBEE | len=   8 | Button_5
+    .strings | 0x4BC00 | len=  10 | mount-data
+    .strings | 0x4BC16 | len= 323 | Mounts the application data of the specified title so it can be accessed from the host PC. The passcode fingerprint can be obtained from the publishing tool. /fingerprint is required the first time application data for each Title ID is mounted, after which the passcode fingerprint value will be stored, and may be omitted.
+    .strings | 0x4BE9E | len=  19 | dump-title-metadata
+[!] .strings | 0x4BEC6 | len= 430 | Dumps APR metadata for the specified installed package to <file> so that it can be sent to SIE for analysis. If /titleId is not specified, metadata will be dumped for the currently running application. The passcode fingerprint can be obtained from the publishing tool. /fingerprint is required the first time title metadata for each Title ID is dumped, after which the passcode fingerprint value will be stored and may be omitted.
+    .strings | 0x4C226 | len=  23 | dump-workspace-metadata
+    .strings | 0x4C256 | len= 215 | Dumps APR metadata for the specified workspace to <file> so that it can be sent to SIE for analysis. If neither /guid nor /workspace are specified, metadata for the current host PC's mirror workspace will be dumped.
+    .strings | 0x4C406 | len=  53 | Cannot specify /guid and /workspace at the same time.
+    .strings | 0x4C472 | len=  11 | {0} {1}/{2}
+    .strings | 0x4C48A | len=  22 | {0:HH:mm:ss.fff} [{1}]
+    .strings | 0x4C4B8 | len=  15 | installed-tools
+    .strings | 0x4C4D8 | len= 150 | Lists details of the currently installed PlayStation(R)5 SDK tools. This can output to stdout in YAML, or be saved to a specified file in XML or YAML.
+    .strings | 0x4C606 | len=   3 | XML
+    .strings | 0x4C60E | len=  36 | Can only save to file in XML format.
+    .strings | 0x4C658 | len=   4 | YAML
+    .strings | 0x4C662 | len=   5 | Tools
+    .strings | 0x4C66E | len=   7 | Product
+    .strings | 0x4C67E | len=   4 | Name
+    .strings | 0x4C688 | len=   7 | Version
+    .strings | 0x4C698 | len=  16 | entitlement-list
+    .strings | 0x4C6BA | len= 168 | Displays the installed entitlements for the specified <titleId> for the default or specified Target. If <titleId> is omitted it displays all the entitlements installed.
+    .strings | 0x4C80C | len=  14 | {0} (disabled)
+    .strings | 0x4C82A | len=   6 | rebase
+[!] .strings | 0x4C838 | len= 114 | Rebases all application or additional content packages for the given <contentId> into a single remastered package.
+    .strings | 0x4C91E | len=  15 | command-buffers
+    .strings | 0x4C93E | len= 437 | Displays information about AMM or APR command buffers in the specified <process>. <process> may be either a Process ID or Name. If <process> isn't specified and only one process is running, the information for that process will be displayed. <id> is only valid when querying APR command buffer information, in which case specifying one or more <id> values will cause only information for the specified command buffer IDs to be displayed.
+    .strings | 0x4CCAA | len=  67 | Must specify a Process ID if there is more than one process running
+    .strings | 0x4CD32 | len=   3 | AMM
+    .strings | 0x4CD3A | len=   3 | APR
+    .strings | 0x4CD42 | len=  28 | get-network-emulation-preset
+    .strings | 0x4CD7C | len= 188 | Gets one of the three system wide preset network emulation options. The valid range of <option> is 1 to 3. If /output is specified, the preset values will be written to the specified file.
+    .strings | 0x4CEF6 | len=  29 | get-process-network-emulation
+    .strings | 0x4CF32 | len= 256 | Gets one of the process specific policy table settings for the specified <process>. <process> may be either a Process ID or Name. The valid range of <policy> is 0 to 15. If /output is specified, the emulation settings will be written to the specified file.
+    .strings | 0x4D134 | len=   7 | io-dump
+    .strings | 0x4D144 | len=  68 | Generate an I/O controller log, and write it to the specified <file>
+    .strings | 0x4D1CE | len=  14 | io-dump-upload
+    .strings | 0x4D1EC | len= 214 | Generate an I/O controller log for upload to the Crash Reporting System, the Target will generate a dump and power itself off, the dump file will be automatically uploaded to SIE the next time the Target is booted.
+    .strings | 0x4D39A | len=  15 | json-to-capture
+    .strings | 0x4D3BA | len= 229 | Converts a JSON file to a Controller Capture file. The command expects an input file containing a single array of JSON controller capture events, such as a file generated by the command "prospero-ctrl controller capture-to-json".
+    .strings | 0x4D586 | len=  43 | Failed to open input JSON file for reading.
+    .strings | 0x4D5DE | len=  50 | Input file should begin with an opening brace '{{'
+    .strings | 0x4D644 | len=  68 | End of file reached while looking for start of JSON object array ([)
+    .strings | 0x4D6CE | len=  35 | "CtrlType": "CtrlpKeyboardJsonData"
+    .strings | 0x4D716 | len=  32 | "CtrlType": "CtrlpMouseJsonData"
+    .strings | 0x4D758 | len=  37 | "CtrlType": "CtrlpControllerJsonData"
+    .strings | 0x4D7A4 | len=  12 | "CtrlType": 
+    .strings | 0x4D7BE | len=  68 | Warning: Expected closing brace '}}' after end of JSON object array.
+    .strings | 0x4D848 | len=  59 | Conversion complete! {0} JSON events written to CTRLP file.
+    .strings | 0x4D8C0 | len=  54 | [ERROR] - One or more of the keys supplied are invalid
+    .strings | 0x4D92E | len= 100 | [ERROR]: Expected opening brace '{{' of first array entry in JSON file. Instead, found {0}(0x{1:x2})
+    .strings | 0x4D9F8 | len= 116 | [ERROR]: After reading event {0} in JSON file, expected comma separating array entries.
+Instead, found {1}(0x{2:x2})
+    .strings | 0x4DAE2 | len= 124 | [ERROR]: After reading event {0} in JSON file, expected opening brace '{{' of next array entry.
+Instead, found {1}(0x{2:x2})
+    .strings | 0x4DBDC | len=  52 | [ERROR]: End of file found while parsing JSON event.
+    .strings | 0x4DC46 | len=  53 | [ERROR]: Unexpectedly reached end of input JSON file.
+    .strings | 0x4DCB6 | len=  20 | Missing argument to 
+    .strings | 0x4DCE0 | len=   8 | , got ''
+    .strings | 0x4DCF6 | len=  20 | Invalid argument to 
+    .strings | 0x4DD20 | len=   7 | , got '
+    .strings | 0x4DD3E | len=  18 | entitlement-delete
+    .strings | 0x4DD64 | len=  55 | Deletes the entitlement with the specified <contentId>.
+    .strings | 0x4DDD4 | len=  19 | entitlement-details
+    .strings | 0x4DDFC | len=  54 | Displays information about all available entitlements.
+    .strings | 0x4DE6A | len=   3 | PS4
+    .strings | 0x4DE72 | len=   3 | PS5
+    .strings | 0x4DE7A | len=   7 | Unknown
+    .strings | 0x4DE8A | len=  21 | Package not installed
+    .strings | 0x4DEB6 | len=   3 | N/A
+    .strings | 0x4DEBE | len=  21 | Application (Patched)
+    .strings | 0x4DEEA | len=  11 | Application
+    .strings | 0x4DF02 | len=  36 | Additional Content (with extra data)
+    .strings | 0x4DF4C | len=  39 | Additional Content (without extra data)
+    .strings | 0x4DF9C | len=   9 | <unknown>
+    .strings | 0x4DFB0 | len=  19 | entitlement-disable
+    .strings | 0x4DFD8 | len=  56 | Disables the entitlement with the specified <contentId>.
+    .strings | 0x4E04A | len=  18 | entitlement-enable
+    .strings | 0x4E070 | len=  55 | Enables the entitlement with the specified <contentId>.
+    .strings | 0x4E0E0 | len=  13 | save-snapshot
+    .strings | 0x4E0FC | len=  11 | dump-status
+    .strings | 0x4E114 | len= 303 | Writes the current chunk status to a file (playgo-status.xml) in the specified <directory>. If this file is placed next to "playgo-chunks.xml" in the working directory when launching an ELF, the PlayGo status represented by the dump file will automatically be applied to the ELF the next time it is run.
+    .strings | 0x4E374 | len=  21 | Directory not found: 
+    .strings | 0x4E3A0 | len=  10 | get-status
+    .strings | 0x4E3B6 | len= 269 | Gets the PlayGo status for the specified <titleId>. If '/titleId' is not specified, returns PlayGo status for the currently running application. The PlayGo status includes: the speed restriction, chunk status and transfer status of the currently active PlayGo transfer.
+    .strings | 0x4E5D2 | len=  15 | Transfer Status
+    .strings | 0x4E5F2 | len=  23 | PLAYGO_TRANSFER_STATUS_
+    .strings | 0x4E622 | len=  19 | Transfer Speed Mode
+    .strings | 0x4E64A | len=  22 | PLAYGO_TRANSFER_SPEED_
+    .strings | 0x4E678 | len=  22 | Transfer Speed (MiB/s)
+[!] .strings | 0x4E6A6 | len=  69 | N/A (PlayGo emulation not supported for Partially downloaded package)
+    .strings | 0x4E732 | len=  17 | initiate-download
+    .strings | 0x4E756 | len= 327 | Initiates a PlayGo download. If '/install' is 'INITIAL' this command will wait for the initial payload to be installed. Otherwise this command will initiate the download and return immediately. If '/url', '/contentId' or '/scenarioId' are not specified, the corresponding values from the  system software settings will be used.
+    .strings | 0x4E9E6 | len=  15 | Initial payload
+    .strings | 0x4EA06 | len=  13 | load-snapshot
+    .strings | 0x4EA22 | len= 157 | Loads a saved PlayGo chunk status snapshot (e.g. from the 'playgo save-snapshot' command) from the playgo-status.xml file <path> for the specified <titleId>.
+    .strings | 0x4EB5E | len=  10 | next-chunk
+    .strings | 0x4EB74 | len= 400 | Completes the install of the specified number of chunks from the top of the PlayGo to-do list for the specified <titleId>. If '/titleId' is not specified any PlayGo chunks for the currently running application will be installed. Fewer chunks than the requested <count> may be installed if all chunks have been installed, or the PlayGo transfer is running in "MANUAL" mode (see playgo start-transfer).
+    .strings | 0x4EE96 | len=  22 | {0} chunk(s) installed
+[!] .strings | 0x4EEC4 | len=  99 | Operation is not possible with a partially downloaded package as PlayGo emulation is not supported.
+    .strings | 0x4EF8C | len=  16 | set-chunk-status
+[!] .strings | 0x4EFAE | len= 495 | Sets the chunk status to either the 'INITIAL' state (only the initial payload of the application is installed), or the 'COMPLETED' state (all chunks for the requested scenario and language are installed). If '/language' is specified, the chunks for the specified language(s) are installed, otherwise chunks for the current system language are installed. If the package data for the specified <titleId> is only partially downloaded, this command will wait for the remaining data to be downloaded.
+    .strings | 0x4F392 | len=   7 | INITIAL
+    .strings | 0x4F3A2 | len=   9 | COMPLETED
+    .strings | 0x4F3B6 | len=  18 | Unexpected state: 
+    .strings | 0x4F3DC | len=  14 | start-transfer
+    .strings | 0x4F3FA | len= 582 | Starts a PlayGo transfer for the specified <titleId> from the current chunk status. If '/titleId' is not specified, a PlayGo transfer will be started for the currently running application. If 'mode' is not specified the default PlayGo transfer speed setting from the system software settings is used. If "CUSTOM" is specified, the '/speed' argument must also be specified, otherwise '/speed' is ignored. If "MANUAL" is specified then PlayGo installation will be paused before before downloading each chunk until it is explicitly requested (e.g. using a "playgo next-chunk" command).
+    .strings | 0x4F888 | len=  49 | '/speed' must be specified when using custom mode
+[!] .strings | 0x4F8EC | len= 106 | Specifying /mode is not possible with a partially downloaded package as PlayGo emulation is not supported.
+    .strings | 0x4F9C2 | len=   4 | HIGH
+    .strings | 0x4F9CC | len=   6 | MEDIUM
+    .strings | 0x4F9DA | len=   3 | LOW
+    .strings | 0x4F9E2 | len=   6 | CUSTOM
+    .strings | 0x4F9F0 | len=   6 | MANUAL
+    .strings | 0x4F9FE | len=  13 | stop-transfer
+    .strings | 0x4FA1A | len= 159 | Stops a PlayGo transfer for the specified <titleId>. If '/titleId' is not specified any PlayGo transfers for the currently running application will be stopped.
+    .strings | 0x4FB5A | len=  11 | application
+    .strings | 0x4FB72 | len=  38 | Commands for working with applications
+    .strings | 0x4FBC0 | len=  10 | controller
+    .strings | 0x4FBD6 | len=  31 | Commands for controller capture
+    .strings | 0x4FC16 | len=  11 | diagnostics
+    .strings | 0x4FC2E | len=  21 | Diagnostic operations
+    .strings | 0x4FC5A | len=  10 | filesystem
+    .strings | 0x4FC70 | len=  56 | Commands for working with the PlayStation(R) file system
+    .strings | 0x4FCE2 | len=   7 | network
+    .strings | 0x4FCF2 | len=  51 | Commands for modifying and viewing network settings
+    .strings | 0x4FD5A | len=   4 | user
+    .strings | 0x4FD64 | len=  51 | Commands for modifying and viewing user login state
+[!] .strings | 0x4FDCC | len=   7 | package
+[!] .strings | 0x4FDDC | len=  34 | Commands for working with packages
+    .strings | 0x4FE22 | len=   6 | playgo
+    .strings | 0x4FE30 | len=  17 | PlayGo operations
+    .strings | 0x4FE54 | len=   5 | power
+    .strings | 0x4FE60 | len=  16 | Power operations
+    .strings | 0x4FE82 | len=  12 | process-dump
+    .strings | 0x4FE9C | len=  39 | Commands for working with process dumps
+    .strings | 0x4FEEC | len=   7 | process
+    .strings | 0x4FEFC | len=  35 | Commands for working with processes
+    .strings | 0x4FF44 | len=   8 | savedata
+    .strings | 0x4FF56 | len=  35 | Commands for working with save data
+    .strings | 0x4FF9E | len=   8 | settings
+    .strings | 0x4FFB0 | len=  55 | Commands for modifying/viewing target and host settings
+    .strings | 0x50020 | len=   6 | target
+    .strings | 0x5002E | len=  33 | Commands for working with targets
+    .strings | 0x50072 | len=   9 | workspace
+    .strings | 0x50086 | len=  20 | Workspace operations
+    .strings | 0x500B0 | len=   9 | rest-mode
+    .strings | 0x500C4 | len= 127 | Puts the default or specified Target(s) into rest mode.  Use 'rest-mode /target:*' to put all available Targets into rest mode.
+    .strings | 0x501C4 | len=   9 | safe-mode
+    .strings | 0x501D8 | len= 902 | Boots the default or specified Target into safe mode, if "MENU" is specified, this command will block until Ctrl^C is hit and allow the Safe Mode menu to be controlled remotely by typing on the command line - type "help" to get a list of available commands. If "MENU" is not specified this command will run the corresponding safe mode option, without requiring confirmation with the controller. If the Target is not powered off, it will be put into the "off" state before attempting any of these operations. "INITIALIZE" is equivalent to Safe Mode option "6. Reset PS5". "REINSTALL" is equivalent to Safe Mode option "7. Reset PS5 (Reinstall System Software)".  If "REINSTALL" is specified, a PUP file on the host PC may be supplied using the "/pup" argument, otherwise Safe Mode will attempt to use the PUP file located under "/PS5/UPDATE/PS5UPDATE.PUP" on a USB storage device attached to the Target.
+    .strings | 0x508E6 | len=  67 | 
+Please try removing and reinserting the power cable on the target.
+    .strings | 0x5096E | len=  26 | /pup is incompatible with 
+    .strings | 0x509A4 | len=  10 | INITIALIZE
+    .strings | 0x509BA | len=   9 | REINSTALL
+    .strings | 0x509CE | len=   4 | MENU
+    .strings | 0x509D8 | len=  25 | Invalid safe mode option.
+    .strings | 0x50A0C | len=   6 | delete
+    .strings | 0x50A1A | len= 264 | Deletes save data directories for the specified title ID. '/directory:' may be specified zero or more times, if no directories are provided, all save data directories for the given title ID will be deleted, otherwise only the specified directories will be deleted.
+    .strings | 0x50C2C | len=   6 | export
+    .strings | 0x50C3A | len= 334 | Exports save data directories for the user that is currently logged in for the specified title ID to the specified host path. '/directory:' may be specified zero or more times, if no directories are provided, all save data directories for the given title ID will be exported, otherwise only the specified directories will be exported.
+    .strings | 0x50ED8 | len=   6 | import
+    .strings | 0x50EE6 | len= 297 | Imports save data directories for the user that is currently logged into the Target. '/directory:' is relative to <path>, and may be specified zero or more times; if no directories are provided, all save data directories will be imported, otherwise only the specified directories will be imported.
+    .strings | 0x5113A | len=  51 | Lists all the save data directories for all titles.
+    .strings | 0x511A2 | len=  10 | screenshot
+    .strings | 0x511B8 | len= 460 | Captures a screenshot of the Target screen. If /mode is not specified "AUTO" is used. Use "GAME" for the game image, use "SYSTEM" for the system software image, and "AUTO" for the exact view. If /device is "HMD" the screenshot will be taken in VR mode if available, "TV" is the default and will cause the screenshot to be the normal TV output. The output format is based on the file extension. Supported extensions are: .jxr, .exr, .jpeg, .jpg, .bmp, and .png.
+    .strings | 0x51552 | len=   4 | .jxr
+    .strings | 0x5155C | len=   4 | .hdp
+    .strings | 0x51566 | len=   4 | .wdp
+    .strings | 0x51570 | len=   4 | .exr
+    .strings | 0x5157A | len=   4 | .bmp
+    .strings | 0x51584 | len=   4 | .png
+    .strings | 0x5158E | len=   5 | .jpeg
+    .strings | 0x5159A | len=   4 | .jpg
+    .strings | 0x515A4 | len=  22 | Invalid file extension
+    .strings | 0x515D8 | len=   3 | HMD
+    .strings | 0x515E0 | len=   4 | GAME
+    .strings | 0x515EA | len=   6 | SYSTEM
+    .strings | 0x515F8 | len=   4 | AUTO
+    .strings | 0x51602 | len=  14 | Invalid device
+    .strings | 0x51620 | len=  12 | Invalid mode
+    .strings | 0x5163A | len=  32 | Can not write to read-only file.
+    .strings | 0x5167C | len=   5 | /app1
+    .strings | 0x51692 | len=   4 | tEXt
+    .strings | 0x5169C | len=  19 | dd/MM/yyyy hh:mm:ss
+    .strings | 0x516C4 | len=  10 | /tIME/Year
+    .strings | 0x516DA | len=  11 | /tIME/Month
+    .strings | 0x516F2 | len=   9 | /tIME/Day
+    .strings | 0x51706 | len=  10 | /tIME/Hour
+    .strings | 0x5171C | len=  12 | /tIME/Minute
+    .strings | 0x51736 | len=  12 | /tIME/Second
+    .strings | 0x51750 | len=   4 | iTXt
+    .strings | 0x5175A | len=   8 | /Keyword
+    .strings | 0x5176C | len=  10 | /TextEntry
+    .strings | 0x51782 | len=   3 | jpg
+    .strings | 0x5178A | len=   5 | [271]
+    .strings | 0x51796 | len=   4 | Make
+    .strings | 0x517A0 | len=   5 | [272]
+    .strings | 0x517AC | len=   6 | Source
+    .strings | 0x517BA | len=   5 | [305]
+    .strings | 0x517C6 | len=   8 | Software
+    .strings | 0x517D8 | len=   5 | [306]
+    .strings | 0x517E4 | len=  13 | Creation Time
+    .strings | 0x51800 | len=   9 | [Comment]
+    .strings | 0x51814 | len=   7 | Comment
+    .strings | 0x51824 | len=  12 | [Game Title]
+    .strings | 0x5183E | len=  10 | Game Title
+    .strings | 0x51854 | len=   3 | png
+    .strings | 0x5185C | len=  21 | set-network-emulation
+    .strings | 0x51888 | len= 165 | Sets all policy table entries to either the values specified in the <file>, or to the preset values specified by the <option>. The valid range of <option> is 0 to 3.
+    .strings | 0x519D4 | len=  20 | Could not open file 
+    .strings | 0x519FE | len=  29 | , or it is an invalid option.
+    .strings | 0x51A3A | len=  29 | set-process-network-emulation
+    .strings | 0x51A76 | len= 287 | Sets one policy table entry <policy> for the specified <process> to either the values specified in <file>, or to the preset values specified by the option number.The valid range of <option> is 1 to 3.  The valid range of <policy> is 0 to 15. <process> may be either a Process ID or Name.
+    .strings | 0x51CB6 | len=  36 | Exports the settings to an XML file.
+    .strings | 0x51D00 | len=   8 | 0x{0:X8}
+    .strings | 0x51D12 | len=  18 | <unknown type {0}>
+    .strings | 0x51D38 | len=  14 | BinaryToString
+    .strings | 0x51D56 | len=   3 | 1.0
+    .strings | 0x51D5E | len=   5 | UTF-8
+    .strings | 0x51D6A | len=   7 | element
+    .strings | 0x51D7A | len=   7 | version
+    .strings | 0x51D8E | len=   8 | prospero
+    .strings | 0x51DA0 | len=   7 | setting
+    .strings | 0x51DB0 | len=   3 | key
+    .strings | 0x51DB8 | len=   4 | dest
+    .strings | 0x51DC2 | len=   8 | 0x{0:x2}
+    .strings | 0x51DD4 | len=   4 | size
+    .strings | 0x51DDE | len=   4 | type
+    .strings | 0x51DE8 | len=   7 | 0x{0:x}
+    .strings | 0x51DF8 | len=   5 | value
+    .strings | 0x51E04 | len=   4 | name
+    .strings | 0x51E0E | len=   4 | desc
+    .strings | 0x51E18 | len=  78 | Warning: A limited number of settings can be retrieved when the target is off.
+    .strings | 0x51EB6 | len=   6 | {0:x2}
+    .strings | 0x51EC4 | len=   6 | devkit
+    .strings | 0x51ED2 | len=   7 | testkit
+    .strings | 0x51EE2 | len=   9 | newdevkit
+    .strings | 0x51EF6 | len=  11 | newdevkit_2
+    .strings | 0x51F0E | len=  10 | newtestkit
+    .strings | 0x51F24 | len=  12 | newtestkit_2
+    .strings | 0x51F3E | len=  16 | registrybytesize
+    .strings | 0x51F60 | len=  12 | registrytype
+    .strings | 0x51F7A | len=  14 | norebootneeded
+    .strings | 0x51F98 | len=   4 | true
+    .strings | 0x51FA2 | len=   3 | eng
+    .strings | 0x51FAA | len=   3 | jpn
+    .strings | 0x51FB2 | len=   8 | readonly
+    .strings | 0x51FC4 | len=  13 | noparentgroup
+    .strings | 0x51FE0 | len=   3 | bit
+    .strings | 0x51FE8 | len=  39 |   Error when parsing node: {0}, ignored
+    .strings | 0x52038 | len=   7 | hwtypes
+    .strings | 0x52048 | len=   5 | entry
+    .strings | 0x52054 | len=   8 | registry
+    .strings | 0x52066 | len=  32 |   Unknown platform: {0}, ignored
+    .strings | 0x520A8 | len=  35 |   Unknown XML version: {0}, ignored
+    .strings | 0x520F0 | len= 128 | Imports the settings from the exported settings XML file. Specifying the /reboot flag permits the target to reboot if necessary.
+    .strings | 0x521F2 | len=  41 | Key 0x{0:x8} not found in target, ignored
+    .strings | 0x52246 | len=  73 | Key 0x{0:x8} has different type (read 0x{1:x}, expected 0x{2:x}), ignored
+    .strings | 0x522DA | len=   7 | ToInt32
+    .strings | 0x522EA | len=  17 | StringToByteArray
+    .strings | 0x5230E | len=  59 | Key 0x{0:x8} has unrecognized setting type 0x{1:x}, ignored
+    .strings | 0x52386 | len=  73 | Key 0x{0:x8} has different size (read 0x{1:x}, expected 0x{2:x}), ignored
+    .strings | 0x5241A | len=  80 | Key 0x{0:x8} has different destination (read 0x{1:x}, expected 0x{2:x}), ignored
+    .strings | 0x524BC | len=  35 | Unknown platform: <{0}> in xml file
+    .strings | 0x52504 | len=  37 | Unsupported version <{0}> in xml file
+    .strings | 0x52550 | len=  18 | Processing target 
+[!] .strings | 0x52576 | len=  28 | key 0x{0:x8}, error 0x{1:x8}
+    .strings | 0x525B0 | len=  35 | Applied settings, rebooting target 
+    .strings | 0x525FE | len=  26 | SystemSoftwareModuleStatus
+    .strings | 0x52638 | len=   9 | : {0} {1}
+    .strings | 0x5264C | len=  45 | [ERROR]: Force network test already specified
+    .strings | 0x526A8 | len=  37 | [ERROR]: No connect already specified
+    .strings | 0x526F4 | len=  37 | [ERROR]: Resolution already specified
+    .strings | 0x52740 | len=   5 | 1080p
+    .strings | 0x5274C | len=   4 | 720p
+    .strings | 0x52756 | len=   4 | 540p
+    .strings | 0x52760 | len=   4 | 360p
+    .strings | 0x5276A | len=  27 | [ERROR]: Invalid resolution
+    .strings | 0x527A2 | len=  37 | [ERROR]: Frame rate already specified
+    .strings | 0x527EE | len=  27 | [ERROR]: Invalid frame rate
+    .strings | 0x52826 | len=  36 | [ERROR]: Bandwidth already specified
+    .strings | 0x52870 | len=  15 | resolution={0}&
+    .strings | 0x52890 | len=  15 | frame_rate={0}&
+    .strings | 0x528B0 | len=  22 | maximum_bandwidth={0}&
+    .strings | 0x528DE | len=  22 | skip_network_test={0}&
+    .strings | 0x5290C | len=  22 | connect_to_target={0}&
+    .strings | 0x5293A | len=   5 | video
+[!] .strings | 0x52946 | len= 813 | Captures video to <filename>.
+  /force-net-test – force network tests prior to starting the capture. If the network tests fail, the capture will not start. (by default the network tests is not performed)
+  /no-connect - specifies that the host should not take ownership of the target while capturing video
+  /bandwidth:{kilobits per second} – specify max bandwidth to use, default = 10000 kbps
+  /frame-rate:{60|30} – specify frame rate, default = 60
+  /resolution:{360p|540p|720p|1080p} – specify capture resolution, default is 1080p
+  /length:<time> – specify duration of capture, the default unit is seconds, but optional unit suffixes can be used for days(d), hours(h), minutes(m), seconds(s), for example : 1d2h32m16s. If this parameter is omitted then the capture continues until the user presses ctrl + c.
+
+    .strings | 0x52FA2 | len=  89 | ^((?<value>\d+)|((?<days>\d+)d)?((?<hours>\d+)h)?((?<minutes>\d+)m)?((?<seconds>\d+)s)?)$
+    .strings | 0x53056 | len=  31 | [ERROR]: Failed to parse length
+    .strings | 0x53096 | len=   4 | days
+    .strings | 0x530A0 | len=   5 | hours
+    .strings | 0x530AC | len=   7 | minutes
+    .strings | 0x530BC | len=   7 | seconds
+    .strings | 0x530CC | len=   9 | Filename=
+    .strings | 0x530E0 | len=  36 | E7E59ADB-1525-42CC-95DE-F32782B4AFD6
+    .strings | 0x5312A | len=  85 | Failed to initialize Remote Viewer API.  Ensure Remote Viewer is installed correctly.
+    .strings | 0x531D6 | len=  29 | [ERROR]: Invalid length value
+    .strings | 0x53212 | len=  45 | [ERROR]: length value specified is too large!
+    .strings | 0x5326E | len=  18 | prospero://{0}?{1}
+    .strings | 0x53294 | len=  56 | [ERROR]: Didn't get expected session start notification.
+    .strings | 0x53306 | len=  11 | file:///{0}
+    .strings | 0x5331E | len=  58 | [ERROR]: Session not yet initiated, nothing will be saved.
+    .strings | 0x53394 | len=   7 | clients
+    .strings | 0x533A4 | len=  70 | Displays a list of applications currently using Target Manager Server.
+    .strings | 0x53432 | len=   8 | Clients:
+    .strings | 0x53444 | len=  11 | - Name: {0}
+    .strings | 0x5345C | len=  20 |   API Instances: {0}
+    .strings | 0x53486 | len=  13 | TSC Frequency
+    .strings | 0x534A2 | len=  23 | [{0:D2}:{1:D2}:{2:D2}] 
+    .strings | 0x534D2 | len=  62 | Displays the console output of the Target until Ctrl^C is hit.
+    .strings | 0x53550 | len=   8 | playback
+    .strings | 0x53562 | len= 250 | Play the controller events from the file specified in <path>. /noskip prevents skipping to the first timestamp in the recorded file. /nowait will stop once playback data has been transferred to the Target instead of waiting for playback to complete. 
+    .strings | 0x53758 | len=  69 | CTRLP is not supported in assist mode for targets older than SDK 1.00
+    .strings | 0x537E4 | len=  28 | Unable to open file. Error: 
+    .strings | 0x5381E | len=  25 | Incompatible file version
+[!] .strings | 0x53852 | len=  24 | CTRLP.startPlayback send
+    .strings | 0x53884 | len=  24 | CTRLP.startPlayback recv
+    .strings | 0x538B6 | len=  49 | Unable to read capture data - file may be corrupt
+    .strings | 0x5391A | len=  10 | Wrong size
+    .strings | 0x53930 | len=  24 | Input data is incomplete
+    .strings | 0x53962 | len=  30 | Playback successfully executed
+    .strings | 0x539A0 | len=  23 | Failed to stop playback
+    .strings | 0x539D0 | len=   6 | record
+    .strings | 0x539DE | len= 175 | Records controller events and output the data to the file specified by <path>. If device is not specified the default is "All". '/device:' may be specified zero or more times.
+    .strings | 0x53B3E | len=  86 | Overwrite existing files by specifying /overwrite. Recording stops when Ctrl^C is hit.
+    .strings | 0x53BEC | len=  27 | extract-structured-userdata
+    .strings | 0x53C24 | len= 204 | Extracts structured user data from the specified <dumpfile> and converts it to JSON.  If /output is specified, data is written to a correspondingly-named file, otherwise output is directed to the console.
+    .strings | 0x53DBE | len=  79 | Core dump handler did not finish due to exception. User data may be incomplete.
+    .strings | 0x53E5E | len=  16 | extract-userdata
+    .strings | 0x53E80 | len=  97 | Extracts user data from the specified <dumpfile> and writes it to the file specified by <output>.
+    .strings | 0x53F44 | len=  51 | Core dump handler did not finish due to exception (
+    .strings | 0x53FAC | len=  31 | ). User data may be incomplete.
+    .strings | 0x53FEC | len=  37 | Dump file does not contain user data.
+    .strings | 0x54038 | len=  16 | extract-userfile
+    .strings | 0x5405A | len=  85 | Extracts a single user file from <dumpfile> and writes it to the given <output> path.
+    .strings | 0x54106 | len=  17 | extract-userfiles
+    .strings | 0x5412A | len=  75 | Extracts all the user files from <dumpfile> into the specified <directory>.
+    .strings | 0x541C2 | len=  26 | Extracted: "{0}" to: "{1}"
+    .strings | 0x541F8 | len=  11 | {0}({1}){2}
+    .strings | 0x54214 | len=   7 | %{0:X2}
+    .strings | 0x54224 | len=  13 | list-userfile
+    .strings | 0x54240 | len=  60 | Extracts a list of user files from the specified <dumpfile>.
+    .strings | 0x542BA | len=   4 | view
+    .strings | 0x542C4 | len= 192 | Displays detailed information from the specified <dumpfile>. Available information includes: console output, missing memory dumps, system, application, virtual memory, and process information.
+    .strings | 0x54446 | len=  23 | csharp_report/exception
+    .strings | 0x54476 | len=   9 | MonoVmLog
+    .strings | 0x5448A | len=  10 | SystemInfo
+    .strings | 0x544A0 | len=   7 | PROCESS
+    .strings | 0x544B0 | len=   7 | Process
+    .strings | 0x544C0 | len=   4 | AMPR
+    .strings | 0x544CA | len=  17 | AmmCommandBuffers
+    .strings | 0x544EE | len=  17 | AprCommandBuffers
+    .strings | 0x54512 | len=  13 | AmprErrorInfo
+    .strings | 0x5452E | len=   7 | CONSOLE
+    .strings | 0x5453E | len=  13 | ConsoleOutput
+    .strings | 0x5455A | len=  11 | APPLICATION
+    .strings | 0x54572 | len=  15 | ApplicationInfo
+    .strings | 0x54592 | len=  18 | MissingMemoryDumps
+    .strings | 0x545B8 | len=  30 | PROCESS_DUMP_CONTENT_MINIDUMP|
+    .strings | 0x545F6 | len=   7 | Content
+    .strings | 0x54606 | len=  25 | SubsidiaryApplicationInfo
+    .strings | 0x5463A | len=  13 | FrequencyInfo
+    .strings | 0x54656 | len=  13 | VIRTUALMEMORY
+    .strings | 0x54672 | len=  25 | ExternalVirtualMemoryInfo
+    .strings | 0x546A6 | len=  27 | AdditionalVirtualMemoryInfo
+    .strings | 0x546DE | len=  11 | get-default
+    .strings | 0x546F6 | len=  28 | Displays the default Target.
+    .strings | 0x54730 | len=  10 | [WARNING]:
+    .strings | 0x54746 | len=   8 | [ERROR]:
+    .strings | 0x54758 | len=  17 | {0} {1} (0x{2:x})
+    .strings | 0x54788 | len=   9 | [ERROR]: 
+    .strings | 0x5479C | len=   3 | , (
+    .strings | 0x547A8 | len=   6 | Usage:
+    .strings | 0x547C0 | len=  28 | get-filesystem-agent-logging
+    .strings | 0x547FA | len=  63 | Displays the FileSystem Management Agent logging configuration.
+    .strings | 0x5487A | len=  28 | set-filesystem-agent-logging
+    .strings | 0x548B4 | len= 133 | Configure FileSystem Management Agent logging. Changes made by this command will be reset when the target is rebooted or powered off.
+    .strings | 0x549C0 | len=   5 | ERROR
+    .strings | 0x549CC | len=   7 | MINIMAL
+    .strings | 0x549DC | len=   7 | VERBOSE
+    .strings | 0x549EC | len=  26 | Unexpected logging level: 
+    .strings | 0x54A22 | len=   3 | TTY
+    .strings | 0x54A2A | len=   4 | PCAP
+    .strings | 0x54A34 | len=  27 | Unexpected logging format: 
+    .strings | 0x54A6C | len=   4 | help
+    .strings | 0x54A76 | len=  57 | Displays help for [group], similar to [cmd], or all help.
+    .strings | 0x54AEA | len=  11 | interactive
+    .strings | 0x54B02 | len=  48 | Executes prospero-ctrl in REPL/interactive mode.
+    .strings | 0x54B64 | len=   7 | install
+[!] .strings | 0x54B74 | len=  79 | Installs the package located at <path> onto the default or specified Target(s).
+    .strings | 0x54C14 | len=  16 | File not found! 
+[!] .strings | 0x54C36 | len=  64 | Lists all installed packages on the default or specified Target.
+    .strings | 0x54CB8 | len=   7 | TitleId
+    .strings | 0x54CC8 | len=   9 | TitleName
+    .strings | 0x54CDC | len=   9 | uninstall
+[!] .strings | 0x54CF0 | len= 402 | Uninstalls packages with the given <titleId>. If /type is not specified all package types for the given <titleId> are uninstalled. If /type is "AC" or "AC_PATCH", /contentId may be specified to indicate specific additional content to uninstall, otherwise all additional content for the given <titleId> is removed.  If /type is "PATCH" then only the patch package for the given <titleId> is uninstalled.
+    .strings | 0x5501C | len=   8 | AC_PATCH
+    .strings | 0x5502E | len=   5 | PATCH
+    .strings | 0x5503A | len=  21 | Invalid type option: 
+    .strings | 0x55066 | len=  32 |  is not installed on the target.
+    .strings | 0x550A8 | len=  56 | Sets the System Name of the default or specified Target.
+    .strings | 0x5511A | len=  12 | set-hostname
+    .strings | 0x55134 | len= 300 | Changes the DevKit address used by Target Manager Server.  Typically this is used to either tell Target Manager Server to use a hostname rather than a static IP address, in which case the resolved address must be the same, or to update an address that is no longer the correct address for the Target.
+    .strings | 0x5538E | len=   6 | update
+    .strings | 0x5539C | len=  60 | Performs a system update on the default or specified Target.
+    .strings | 0x55416 | len=  24 | Invalid or corrupt file.
+    .strings | 0x55448 | len=  23 | get-debug-agent-logging
+    .strings | 0x55478 | len=  47 | Displays the Debug Agent logging configuration.
+    .strings | 0x554D8 | len=  23 | set-debug-agent-logging
+    .strings | 0x55508 | len= 117 | Configure Debug Agent logging. Changes made by this command will be reset when the target is rebooted or powered off.
+    .strings | 0x555F4 | len=  11 | {0} 0x{1:x}
+    .strings | 0x5560C | len=  11 | set-default
+    .strings | 0x55624 | len=  24 | Sets the default Target.
+    .strings | 0x55656 | len=  14 | Couldn't find 
+    .strings | 0x55674 | len=  32 |  in the target list. Try adding 
+    .strings | 0x556B6 | len=  30 |  with prospero-ctrl target add
+    .strings | 0x556F4 | len=  89 | Deletes the specified Target(s).  Use 'delete /target:*' to delete all available Targets.
+    .strings | 0x557A8 | len=  24 | Failed to delete target 
+    .strings | 0x557DA | len=   3 |  - 
+    .strings | 0x557E2 | len=  19 | get-devlan-settings
+    .strings | 0x5580A | len=  65 | Displays the DEV LAN settings of the default or specified Target.
+    .strings | 0x5588E | len=  28 | <Unexpected IP address type>
+    .strings | 0x558C8 | len=  19 | set-devlan-settings
+    .strings | 0x558F0 | len= 329 | Sets one or more DEV LAN settings for the default or specified Target. At least one of the optional arguments must be provided. Any DevLan setting not specified will not be modified. The value for /flags is a 32 bit unsigned integer. If bit 0 == 0, the Target will use DHCP. If bit 0 == 1, the Target will use a fixed IP address.
+    .strings | 0x55B84 | len=  39 | At least one argument must be specified
+    .strings | 0x55BD4 | len=  22 | Failed to set setting 
+    .strings | 0x55C08 | len=   4 | find
+    .strings | 0x55C12 | len=  52 | [[[/start:<ipAddr>] /end:<ipAddr>] /subnet:<ipAddr>]
+    .strings | 0x55C7C | len= 105 | Discovers Targets available on the Host PC's subnet or optionally filtered by IP address range or subnet.
+    .strings | 0x55D50 | len=   4 | Host
+    .strings | 0x55D5A | len=   8 | HostName
+    .strings | 0x55D6C | len=  15 | boot-parameters
+    .strings | 0x55D8C | len=  86 | Displays the current boot parameters and default parameters if different from current.
+    .strings | 0x55E3A | len=  27 | ReleaseCheckMode: {0} ({1})
+    .strings | 0x55E72 | len=  21 | ReleaseCheckMode: {0}
+    .strings | 0x55E9E | len=  24 | get-server-logging-level
+    .strings | 0x55ED0 | len=  53 | Gets the logging level used by Target Manager Server.
+    .strings | 0x55F3C | len=  13 | {0} (DEFAULT)
+    .strings | 0x55F58 | len=  10 | {0} (FULL)
+    .strings | 0x55F6E | len=   9 | {0} ({1})
+    .strings | 0x55F82 | len=  36 | Multiple trailing args not supported
+    .strings | 0x55FDA | len=   3 | >|<
+    .strings | 0x55FEC | len=   5 |  ... 
+    .strings | 0x55FF8 | len=   3 | }] 
+    .strings | 0x56006 | len=   4 |  ...
+    .strings | 0x56010 | len=  19 | [/target:<target>] 
+    .strings | 0x56038 | len=  23 | [/target:<target> ...] 
+    .strings | 0x5606C | len=   3 |  [<
+    .strings | 0x56074 | len=   7 | > ...]]
+    .strings | 0x5608A | len=   6 | > ...]
+    .strings | 0x56098 | len=  28 | Invalid number of arguments!
+    .strings | 0x560D2 | len=  31 | Missing trailing arguments for 
+    .strings | 0x56116 | len=  44 | " is not an acceptable value for parameter "
+    .strings | 0x56170 | len=  21 | "! Should be one of {
+    .strings | 0x5619C | len=  22 | Unexpected arguments: 
+    .strings | 0x561CA | len=  52 | This command does not support any /target arguments!
+    .strings | 0x56234 | len=  53 | This command only supports a single /target argument!
+    .strings | 0x562A6 | len=  29 | " is not an acceptable value!
+    .strings | 0x562E2 | len=  25 | SN_PROSPERO_CTRL_STOP_{0}
+    .strings | 0x56316 | len=  48 | " is not an acceptable value! Should be one of {
+    .strings | 0x56378 | len=   3 | map
+    .strings | 0x56380 | len= 234 | Maps the PlayStation(R) file system to a drive letter on the host PC.  /display controls how mapped Target folders appear in the host-side directory tree.  If /display is not provided the previous setting is used or IP on first use.  
+    .strings | 0x56556 | len=  16 | Invalid drive: '
+    .strings | 0x56578 | len=   7 | DEFAULT
+    .strings | 0x5658E | len=   4 | NAME
+    .strings | 0x56598 | len=  24 | Invalid display option: 
+    .strings | 0x565CA | len=   7 | monitor
+    .strings | 0x565DA | len=  59 | Monitor notifications from the default or specified Target.
+    .strings | 0x56652 | len=   3 | off
+    .strings | 0x5665A | len= 166 | Powers off the default or specified Target(s). Use 'off /target:*' to power off all available Targets. If /force is specified, the Target(s) are forcibly powered off.
+    .strings | 0x567AE | len= 100 | Powers on the default or specified Target(s).  Use 'on /target:*' to power on all available Targets.
+    .strings | 0x56878 | len=  40 | [ERROR]: Console output connection lost!
+    .strings | 0x568CA | len= 168 | Displays the console output of the specified <process>. <process> may be either a Process ID or Name. Keyboard input or stdin will also be sent to stdin of the process.
+    .strings | 0x56A26 | len=   3 | [A
+    .strings | 0x56A2E | len=   3 | [B
+    .strings | 0x56A36 | len=   3 | [C
+    .strings | 0x56A3E | len=   3 | [D
+    .strings | 0x56A46 | len=   7 | trigger
+    .strings | 0x56A56 | len= 169 | Generates a full or mini process dump file of the specified <process>, and save the dump file to the specified <directory>. <process> may be either a Process ID or Name.
+    .strings | 0x56BAA | len=   4 | MINI
+    .strings | 0x56BB4 | len=  30 | Unexpected process dump type: 
+    .strings | 0x56BF2 | len=  35 | [ERROR]: Debugging connection lost!
+    .strings | 0x56C3A | len=  27 | No matching process found: 
+    .strings | 0x56C72 | len= 381 | Displays information about the state, modules and virtual memory regions of the specified <process>.  <process> may be either a Process ID or Name.  If <process> isn't specified and only one process is running the information for that process will be displayed. To exclude certain objects from the dumped output, use the /nodump:<filter> argument, which can be used multiple times.
+    .strings | 0x56F6E | len= 198 | Kills the specified process running on the Target. If no process is specified and only one process is running on the default Target, kills that process. <process> may be either a Process ID or Name.
+    .strings | 0x570FC | len=  34 | Killing process "{0}" with PID {1}
+    .strings | 0x57142 | len=  42 | Lists all processes running on the Target.
+    .strings | 0x57198 | len=   7 | objects
+    .strings | 0x571A8 | len= 122 | Dumps information about the kernel objects owned by the specified <process>. <process> may be either a Process ID or Name.
+    .strings | 0x5729E | len=   4 | SYNC
+    .strings | 0x572A8 | len=  12 | ULT-RUNTIMES
+    .strings | 0x572C2 | len=   5 | FIBER
+    .strings | 0x572CE | len=  10 | JOBMANAGER
+    .strings | 0x572E4 | len=  98 | ' is not a valid filter. Valid filters are 'all', 'sync', 'ult-runtimes', 'fiber' or 'jobmanager'.
+    .strings | 0x573AA | len=   5 | spawn
+    .strings | 0x573B6 | len=1776 | Spawns the given ELF on the default or specified Target. /args must be the final argument, and all values passed to /args will be treated as arguments for the launched process. Use /nodebug for non-debuggable processes. Use /workspace to mount a dedicated workspace for the lifetime of the process. Use /elfPathFormat to indicate if the path to the ELF is a local Windows path (default) or a workspace path for the workspace specified by /workspace. Use /gp5File to specify a GP5 file to define the layout of the working directory (/app0/). /gp5File cannot be specified if /workingDirectory is specified. /gp5File must be a local Windows path. Use /saveDataRootDirectory to specify a directory to use as an override for the save data root. Use /workingDirectory to specify the working directory of the elf. If /workingDirectory is not specified, the ELF load directory will be used. /workingDirectory must be a local Windows path. Use /systemLibraryVerification to enable system library verification. If "WARN" is specified SLV will generate TTY messages. If "ABORT" is specified problems will generate an exception. Use /mirrorMode to indicate the type of mirroring. Use whole-file (default) to have APR resolve or sceKernelOpen() block until whole file is transferred. Use on-demand to allow APR resolve or sceKernelOpen() to unblock immediately and transfer data as required by the game. If /workspace is specified, /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified. Use /flexibleMemory to override flexible memory size. Alternatively a JSON formatted .ps5launch file containing the above options can be provided instead of an ELF.
+    .strings | 0x58198 | len=   9 | ON-DEMAND
+    .strings | 0x581AC | len=  10 | WHOLE-FILE
+    .strings | 0x581C2 | len=   4 | WARN
+    .strings | 0x581CC | len=   5 | ABORT
+    .strings | 0x581D8 | len=  21 | {0} (ERR: 0x{1:x}{2})
+    .strings | 0x58204 | len=  14 | , AUX: 0x{0:x}
+    .strings | 0x58222 | len=  30 | Unexpected command line format
+    .strings | 0x58260 | len=   8 | /target:
+    .strings | 0x58272 | len=   8 | complete
+    .strings | 0x58288 | len=  10 | prospero> 
+    .strings | 0x5829E | len=   4 | exit
+    .strings | 0x582A8 | len=  37 | [ERROR]: Invalid number of arguments!
+    .strings | 0x582F4 | len=  61 | [ERROR]: No matching command found!  Try 'prospero-ctrl help'
+    .strings | 0x58370 | len=  51 | [ERROR]: No matching command found!  Did you mean:
+
+    .strings | 0x583D8 | len=   4 |     
+    .strings | 0x583E2 | len=  34 | 
+Use 'prospero-ctrl help' for help
+    .strings | 0x58428 | len=  16 | SIE CONFIDENTIAL
+    .strings | 0x5844A | len=  76 | Copyright (C) 2021 Sony Interactive Entertainment Inc.  All Rights Reserved.
+    .strings | 0x584E4 | len=  10 | version : 
+    .strings | 0x584FA | len=  44 | prospero-ctrl help [<group> [cmd]|<cmd>|ALL]
+    .strings | 0x58554 | len=  76 | Where <group> is a collection of commands grouped around a theme or feature,
+    .strings | 0x585EE | len=  34 | and <cmd> is a specific operation.
+    .strings | 0x58634 | len=  37 | prospero-ctrl <group> <cmd> <options>
+    .strings | 0x58680 | len=   9 |   {0} {1}
+    .strings | 0x58694 | len=  17 | Common arguments:
+    .strings | 0x586B8 | len=  32 |    [/target:<target>]      - {0}
+    .strings | 0x586FA | len=  91 | Performs the command on a single Target, either the specified Target or the default Target.
+    .strings | 0x587B2 | len=  32 |    [/target:<target> ...]  - {0}
+    .strings | 0x587F4 | len= 130 | Performs the command on one or more Targets, either the specified Targets or the default Target.  Use '/target:*' for all Targets.
+    .strings | 0x588FA | len=  90 |    Where <target> is either the network address used to add the Target or its system name.
+[!] .strings | 0x589B0 | len=  41 | Returns 0 (zero) on success 255 on error.
+    .strings | 0x58A04 | len=   3 | all
+[!] .strings | 0x58A0C | len=  30 | Fatal error no plug-ins found.
+[!] .strings | 0x58A4A | len=  28 | Fatal error no groups found.
+    .strings | 0x58A84 | len=   6 | reboot
+    .strings | 0x58A92 | len= 100 | Reboots the default or specified Target(s).  Use 'reboot /target:*' to reboot all available Targets.
+    .strings | 0x58B5C | len=   9 | update-cp
+    .strings | 0x58B70 | len=  10 | recover-cp
+    .strings | 0x58B86 | len= 108 | Updates the Communication Processor (CP) firmware of the specified Target(s) with the update file specified.
+    .strings | 0x58C60 | len=  19 | File does not exist
+    .strings | 0x58C88 | len=  10 | disconnect
+    .strings | 0x58C9E | len=  52 | Disconnects from the default or specified Target(s).
+    .strings | 0x58D08 | len=  34 | [*] SERVER_EVENT_TARGET_ADDED: {0}
+    .strings | 0x58D4E | len=  36 | [*] SERVER_EVENT_TARGET_DELETED: {0}
+    .strings | 0x58D98 | len=  39 | [*] SERVER_EVENT_DEFAULT_TARGET_CHANGED
+    .strings | 0x58DE8 | len=  33 | [*] SERVER_EVENT_COMMS_DISCONNECT
+    .strings | 0x58E2C | len=  29 | [*] Unknown server event: {0}
+    .strings | 0x58E68 | len=  20 | set-fileserving-root
+    .strings | 0x58E92 | len=  75 | Sets the file serving root of the default or specified Target(s) to <path>.
+    .strings | 0x58F2A | len=  24 | set-server-logging-level
+    .strings | 0x58F5C | len=  53 | Sets the logging level used by Target Manager Server.
+    .strings | 0x58FC8 | len=  22 | set-release-check-mode
+    .strings | 0x58FF6 | len=  63 | Sets the release check mode of the default or specified Target.
+    .strings | 0x59076 | len=   7 | RELEASE
+    .strings | 0x59086 | len=   6 | ASSIST
+    .strings | 0x59094 | len=  11 | DEVELOPMENT
+    .strings | 0x590AC | len=  25 | Unrecognized mode value: 
+    .strings | 0x590E0 | len=  10 | show-usage
+    .strings | 0x590F6 | len=  70 | Displays stream usage information for the default or specified Target.
+    .strings | 0x59184 | len=   9 | Available
+    .strings | 0x59198 | len=  10 | Registered
+    .strings | 0x591AE | len=  15 | Primary Streams
+    .strings | 0x591CE | len=   6 | In Use
+    .strings | 0x591DC | len=   4 | Free
+    .strings | 0x591E6 | len=  10 | pcap-start
+    .strings | 0x591FC | len=  35 | <file1> [/file2:<path> /size:<MiB>]
+    .strings | 0x59244 | len= 147 | Starts logging Target communications. If /file2 and /size are specified the files will be rotated each time they reach the size specified by /size.
+    .strings | 0x5936C | len=  45 | Invalid argument: {0}, expected non-zero size
+    .strings | 0x593C8 | len=  18 | Duplicate paths: '
+    .strings | 0x593EE | len=   6 | ' == '
+    .strings | 0x593FC | len=   9 | pcap-stop
+    .strings | 0x59410 | len=  40 | Stops logging all Target communications.
+    .strings | 0x59462 | len=   4 | stop
+    .strings | 0x5946C | len= 100 | Stops the prospero-ctrl process with the given <pid>.  Can't be used to stop an interactive session.
+    .strings | 0x59536 | len=  37 | Failed to stop instance with pid: {0}
+    .strings | 0x59582 | len=  11 | system-dump
+    .strings | 0x5959A | len= 286 | Writes system coredump file(s) to "/devlog/system/sce_coredumps/..." on the default or specified Target. If the setting "Keep Corefiles" is not set no dump file will be created.  If "Enable System Crash Reporting" is set the dump file may be uploaded to SIE from the System Software UI.
+    .strings | 0x597D8 | len=   7 | connect
+[!] .strings | 0x597E8 | len= 228 | Connects to the default or specified Target(s). Use 'connect /target:*' to connect to all available Targets. /force will cause the current host PC to connect, regardless of whether the Target is in use by another host PC or not.
+    .strings | 0x599B2 | len=   5 | : {0}
+    .strings | 0x599BE | len=  15 | : CurrentOwner:
+    .strings | 0x599DE | len=  71 | Displays detailed information about the default or specified Target(s).
+    .strings | 0x59A6E | len=  10 | ExpiryTime
+    .strings | 0x59A84 | len=   5 | Stale
+    .strings | 0x59A90 | len=   7 | Default
+    .strings | 0x59AA0 | len=  11 | Fileserving
+    .strings | 0x59AB8 | len=   4 | Root
+    .strings | 0x59AC2 | len=   7 | Expired
+    .strings | 0x59AD2 | len=  10 | Attributes
+[!] .strings | 0x59AE8 | len=  14 | ConnectionInfo
+    .strings | 0x59B06 | len=   5 | Power
+    .strings | 0x59B12 | len=  17 | DisplayPowerState
+    .strings | 0x59B36 | len=  13 | FSDFolderName
+    .strings | 0x59B52 | len=  11 | MappedDrive
+    .strings | 0x59B6A | len=  12 | <not mapped>
+    .strings | 0x59B84 | len=  15 | <not installed>
+    .strings | 0x59BA4 | len=  13 | DriverVersion
+    .strings | 0x59BC0 | len=  15 | {0}.{1}.{2}.{3}
+    .strings | 0x59BE0 | len=   7 | Targets
+    .strings | 0x59BF0 | len= 119 | List Targets which are currently added to Target Manager Server. Use /update to update the cached info for each target.
+    .strings | 0x59CE0 | len=  10 | MacAddress
+    .strings | 0x59CF6 | len=  10 | DevkitName
+[!] .strings | 0x59D0C | len=  15 | ConnectionState
+    .strings | 0x59D2C | len=  12 | CurrentOwner
+    .strings | 0x59D46 | len=  12 | Availability
+    .strings | 0x59D60 | len=   5 | unmap
+    .strings | 0x59D6C | len=  38 | Unmaps the PlayStation(R) file system.
+    .strings | 0x59DBA | len=  77 | Displays the version information of Target Manager Server and its components.
+    .strings | 0x59E56 | len=  10 | psn-signin
+    .strings | 0x59E6C | len= 118 | Sign the specified user in to PSN. <user> may be either a user name, or a user ID on the default or specified /target.
+    .strings | 0x59F5A | len=  11 | psn-signout
+    .strings | 0x59F72 | len= 119 | Sign the specified user out of PSN. <user> may be either a user name, or a user ID on the default or specified /target.
+    .strings | 0x5A062 | len=   4 | hash
+    .strings | 0x5A06C | len= 142 | Obtains a hash of a file on the host system. The hash algorithm is the default one used by Target Manager System when working with workspaces.
+    .strings | 0x5A18E | len=  21 | system-storage-status
+    .strings | 0x5A1BA | len=  81 | Obtains information about the system storage on the default or specified Target. 
+    .strings | 0x5A25E | len=   6 | create
+    .strings | 0x5A26C | len= 644 | Creates a workspace named <workspace> on the default or specified Target(s). By default, the workspace has no maximum size. If /maxSize is specified the workspace will grow on demand up to /maxSize MiB. If /fixed is specified /reservedSize is required, and /maxSize cannot be specified. /reservedSize causes the workspace to always occupy at least /reservedSize MiB on disk. If /force is specified, then this operation will succeed even if a workspace with the specified name already exists. /storage can be used to select whether the workspace should be created on internal storage, or the M.2 SSD storage, internal storage is used by default.
+    .strings | 0x5A776 | len=  12 | '/maxSize' (
+    .strings | 0x5A790 | len=  57 | ) must be greater than than or equal to '/reservedSize' (
+    .strings | 0x5A804 | len=  74 | This workspace cannot auto grow because /reservedSize is equal to /maxSize
+    .strings | 0x5A89A | len=  49 | '/maxSize' cannot be specified when using 'fixed'
+    .strings | 0x5A8FE | len=  52 | '/reservedSize' must be specified when using 'fixed'
+    .strings | 0x5A968 | len=   6 | deploy
+    .strings | 0x5A976 | len= 461 | Populates the specified <workspace> with files and directories defined by the given GP5 <file>. If /contentConfig is specified then only sce_sys entries with a corresponding "content_config_label" in the GP5 file will be deployed. /contentConfig defaults to "primary". /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5AD12 | len=  13 | Invalid path 
+    .strings | 0x5AD2E | len=   5 | quick
+    .strings | 0x5AD3A | len=   5 | files
+    .strings | 0x5AD46 | len=   4 | file
+    .strings | 0x5AD50 | len=  63 | Transferred {0} {1} ({2} unchanged). Deleted {3} files/folders.
+    .strings | 0x5ADD0 | len=   5 | QUICK
+    .strings | 0x5ADDC | len=   7 | primary
+    .strings | 0x5ADEC | len=   7 | destroy
+    .strings | 0x5ADFC | len= 272 | Deletes the workspace named <workspace> on the default or specified Target(s). /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case / storage must be explicitly specified.
+    .strings | 0x5B01E | len=   4 | diff
+    .strings | 0x5B028 | len= 443 | Displays a list of files in <source> on the host PC which are different in <workspace>. /filter may be specified to limit diffing to specific target subdirectories. Specify /diff to select how file differences should be calculated, the default is "QUICK" which considers files to be the same if they have the same size and their modification times are within 10us of each other. "ACCURATE" considers files to be the same if their hash matches.
+    .strings | 0x5B3A0 | len=  14 | Invalid path: 
+    .strings | 0x5B3BE | len=   8 | ACCURATE
+    .strings | 0x5B3D0 | len=  26 | FILE_ON_HOST_DIR_ON_TARGET
+    .strings | 0x5B406 | len=  26 | DIR_ON_HOST_FILE_ON_TARGET
+    .strings | 0x5B43C | len=  15 | Only on host: '
+    .strings | 0x5B45C | len=  17 | Only on target: '
+    .strings | 0x5B480 | len=   7 | Files '
+    .strings | 0x5B490 | len=   7 | ' and '
+    .strings | 0x5B4A0 | len=  10 | ' differ: 
+    .strings | 0x5B4B6 | len=  22 | Total differences: {0}
+    .strings | 0x5B4E4 | len=   4 | Same
+    .strings | 0x5B4EE | len=  17 | Missing on target
+    .strings | 0x5B512 | len=  10 | Host newer
+    .strings | 0x5B528 | len=  12 | Target newer
+    .strings | 0x5B542 | len=  13 | Size mismatch
+    .strings | 0x5B55E | len=  20 | Compression mismatch
+    .strings | 0x5B588 | len=  30 | In flight compression mismatch
+    .strings | 0x5B5C6 | len=  13 | Hash mismatch
+    .strings | 0x5B5E2 | len=  17 | Local folder scan
+    .strings | 0x5B606 | len=  30 | Draining file comparison queue
+    .strings | 0x5B644 | len=  26 | Draining the changes queue
+    .strings | 0x5B67A | len=  77 | Corrupt metadata, please try running the command `workspace filesystem-check 
+    .strings | 0x5B71A | len=   7 | explore
+    .strings | 0x5B72A | len= 308 | Explore the file system in <workspace> specified by <location>. To view the root directory, <location> must be "/". /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5B994 | len=  19 |                    
+    .strings | 0x5B9BC | len=   5 | <DIR>
+    .strings | 0x5B9C8 | len=  47 |  is a file. Must specify a directory to explore
+    .strings | 0x5BA28 | len=  30 |  does not exist in workspace "
+    .strings | 0x5BA6C | len=  29 |           {0}{1} File(s)  {2}
+    .strings | 0x5BAA8 | len=  23 |           {0}{1} Dir(s)
+    .strings | 0x5BAD8 | len=  16 | filesystem-check
+    .strings | 0x5BAFA | len= 292 | Triggers a filesystem check on the workspace named <workspace> on the default or specified Target.  /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5BD44 | len= 376 | Lists the files in the workspace, <workspace>. /filter may be specified to limit listing to specific subdirectories. /full may be specified to display detailed metadata for each file. /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5C036 | len=   6 | {0:P0}
+    .strings | 0x5C044 | len= 129 | Lists the workspaces on the default or specified target. /full may be specified to display detailed workspace status information.
+    .strings | 0x5C148 | len=  13 | mirror-deploy
+    .strings | 0x5C164 | len= 213 | Populates the current host's mirror workspace with files and directories defined by the given GP5 <file>. Use /launch to specify the ELF directory. This is used to expand the launch_path attribute in the GP5 file.
+    .strings | 0x5C310 | len=  35 | Transferred {0} {1} ({2} unchanged)
+    .strings | 0x5C358 | len=  12 | [ERROR]: {0}
+    .strings | 0x5C372 | len=  11 | mirror-guid
+    .strings | 0x5C38A | len=  52 | Prints the host mirror GUID for the current host PC.
+    .strings | 0x5C3F4 | len=  12 | mirror-purge
+    .strings | 0x5C40E | len=  86 | Deletes the current host PC's system managed workspace, or the one specified by /guid.
+    .strings | 0x5C4BC | len=  11 | mirror-push
+    .strings | 0x5C4D4 | len= 161 | Requests the Workspace File Manager to pre-populate files from <root> on the host PC to the Target mirror storage. Specify /norecurse to do a non-recursive push.
+    .strings | 0x5C618 | len=  25 | Invalid mirror-root-path 
+    .strings | 0x5C64C | len=  15 | mirror-validate
+    .strings | 0x5C66C | len= 195 | Requests the Workspace File Manager to perform a cache validation to ensure that its cache matches the host & target filesystems. This command is only valid if a process is running on the Target.
+    .strings | 0x5C7F4 | len=   7 | Success
+    .strings | 0x5C804 | len=  65 | Target metadata differs from WFM's - file original size different
+    .strings | 0x5C888 | len=  67 | Target metadata differs from WFM's - file compressed size different
+    .strings | 0x5C910 | len=  67 | Target metadata differs from WFM's - file compressed type different
+    .strings | 0x5C998 | len=  61 | Target metadata differs from WFM's - file timestamp different
+    .strings | 0x5CA14 | len=  56 | Target metadata differs from WFM's - file hash different
+    .strings | 0x5CA86 | len=  48 | File exists on target but does not exist on disk
+[!] .strings | 0x5CAE8 | len=  13 | Unknown error
+    .strings | 0x5CB04 | len=  74 | [WARNING]: The parameter <directory> is deprecated and it will not be used
+    .strings | 0x5CB9A | len=  42 | Validation has succeeded. Total files: {0}
+    .strings | 0x5CBF0 | len=  33 | {0}/{1} {2} is not coherent [{3}]
+    .strings | 0x5CC34 | len=   4 | pull
+    .strings | 0x5CC3E | len= 367 | Copies file(s) from <workspace> that match the <source> filter to the <destination> directory on the host PC. The <source> path is always relative to the root of <workspace>. /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5CF1E | len=   8 | . Path: 
+    .strings | 0x5CF30 | len=  48 | Unable to find any files in workspace matching: 
+    .strings | 0x5CF92 | len=  24 | Transferred {0} file(s).
+    .strings | 0x5CFC4 | len=   4 | push
+    .strings | 0x5CFCE | len=1048 | Copies file(s) from the path <source> on the host PC to <destination> in <workspace>. <destination> is always relative to the root of <workspace>. Specify /norecurse to do a non-recursive push. Specify /compressionLevel to configure the level of compression used during transfer. Default compression level is 0, which is no compression. Acceptable values are in the range -4 to 9, where negative values favor compression speed and positive values favor compression ratio. Specify /diff to select how file differences should be calculated, the default is "QUICK" which considers files to be the same if they have the same size and their modification times are within 10us of each other. "ACCURATE" considers files to be the same if their hash matches. Specifying /sync causes any files present on the target which are not present on the host to be deleted. /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.
+    .strings | 0x5D800 | len=  24 | Invalid workspace name "
+    .strings | 0x5D832 | len=  38 | Transferred {0} files ({1} unchanged).
+    .strings | 0x5D880 | len=  27 |  Deleted {0} files/folders.
+    .strings | 0x5D8B8 | len=  17 | Finishing unlinks
+    .strings | 0x5D8DC | len=  17 | Finishing uploads
+    .strings | 0x5D900 | len=   6 | unlink
+    .strings | 0x5D90E | len= 317 | Deletes files or directories recursively from <path> in <workspace>.  /storage will be selected automatically unless a workspace with the given name exists on both the internal storage and the M.2 SSD storage, in which case /storage must be explicitly specified.  <path> is always relative to the root of <workspace>.
+    .strings | 0x5DB8A | len=   8 | INTERNAL
+    .strings | 0x5DBA2 | len=   8 | FullName
+    .strings | 0x5DBB4 | len=   6 | Length
+    .strings | 0x5DBC2 | len=  10 | ToFileTime
+    .strings | 0x5DBD8 | len=  13 | LastWriteTime
+    .strings | 0x5DBFA | len=  36 | 44627EBE-5149-4589-BD54-BC6FC2AF3703
+    .strings | 0x5DC44 | len=   3 |  
+    .strings | 0x5DC4C | len=   8 | 0x{0:x4}
+    .strings | 0x5DC5E | len=   8 | 0x{0:x8}
+    .strings | 0x5DC70 | len=   9 | 0x{0:x16}
+    .strings | 0x5DC84 | len=  14 | {0}{1}/{2} {3}
+    .strings | 0x5DCA2 | len=  51 | 0        20        40        60        80       100
+    .strings | 0x5DD0A | len=  51 | |____.____|____.____|____.____|____.____|____.____|
+    .strings | 0x5DD72 | len=  44 | Progress values must be in the range [0,100]
+    .strings | 0x5DDCC | len=  10 | APIVersion
+    .strings | 0x5DDE2 | len=  13 | ServerVersion
+    .strings | 0x5DE04 | len=   8 | LoadPath
+    .strings | 0x5DE16 | len=  13 | ApplicationId
+    .strings | 0x5DE32 | len=   9 | ParentPid
+    .strings | 0x5DE46 | len=  12 | MainThreadId
+    .strings | 0x5DE60 | len=  10 | EntryPoint
+    .strings | 0x5DE76 | len=  10 | StopReason
+    .strings | 0x5DE8C | len=  12 | AffinityMask
+    .strings | 0x5DEA6 | len=  28 | AvailableHardwareBreakpoints
+    .strings | 0x5DEE0 | len=  23 | UsedHardwareBreakpoints
+    .strings | 0x5DF10 | len=  16 | AbiCompatibility
+    .strings | 0x5DF32 | len=  27 | CurrentRealTimeClockSeconds
+    .strings | 0x5DF6A | len=  10 | CurrentPTC
+    .strings | 0x5DF80 | len=  18 | RunTicksKernelMode
+    .strings | 0x5DFA6 | len=  16 | RunTicksUserMode
+    .strings | 0x5DFC8 | len=  12 | MemoryStatus
+    .strings | 0x5DFE2 | len=   7 | Modules
+    .strings | 0x5DFF2 | len=   7 | Threads
+    .strings | 0x5E002 | len=  15 | UnjoinedThreads
+    .strings | 0x5E022 | len=   5 | Files
+    .strings | 0x5E02E | len=  13 | VirtualMemory
+    .strings | 0x5E04A | len=  11 | ProcessTime
+    .strings | 0x5E062 | len=  18 | CallstackSignature
+    .strings | 0x5E088 | len=  18 | ProcessTimeCounter
+    .strings | 0x5E0AE | len=  27 | ProcessTimeCounterFrequency
+    .strings | 0x5E0E6 | len=  22 | PackageCorruptionError
+    .strings | 0x5E114 | len=   5 | Flags
+    .strings | 0x5E120 | len=  10 | SdkVersion
+    .strings | 0x5E136 | len=  13 | PS4SdkVersion
+    .strings | 0x5E152 | len=  12 | SdkVersion64
+    .strings | 0x5E16C | len=   7 | Objects
+    .strings | 0x5E17C | len=   8 | ToObject
+    .strings | 0x5E18E | len=   4 | File
+    .strings | 0x5E198 | len=   9 | Directory
+    .strings | 0x5E1AC | len=  12 | PLATFORM_PS5
+    .strings | 0x5E1C6 | len=  12 | PLATFORM_PS4
+    .strings | 0x5E1E0 | len=  21 | EXTERNAL_DATA_MISSING
+    .strings | 0x5E20C | len=  16 | STORAGE_INTERNAL
+    .strings | 0x5E22E | len=  20 | STORAGE_EXTERNAL_HDD
+    .strings | 0x5E258 | len=  19 | STORAGE_EXTERNAL_M2
+    .strings | 0x5E280 | len=   3 | All
+    .strings | 0x5E288 | len=   3 | Yes
+    .strings | 0x5E296 | len=  46 | Additional Content (with extra data) (Patched)
+    .strings | 0x5E2F4 | len=  14 | Used (Current)
+    .strings | 0x5E312 | len=   5 | Empty
+    .strings | 0x5E31E | len=   4 | Used
+    .strings | 0x5E328 | len=   9 | PS4_TITLE
+    .strings | 0x5E33C | len=   9 | PS5_TITLE
+    .strings | 0x5E350 | len=   5 | MEDIA
+    .strings | 0x5E35C | len=  13 | NOT_LOGGED_IN
+    .strings | 0x5E378 | len=   9 | LOGGED_IN
+    .strings | 0x5E38C | len=   6 | Status
+    .strings | 0x5E39A | len=  10 | PSN Status
+    .strings | 0x5E3B0 | len=  11 | PSN_STATUS_
+    .strings | 0x5E3C8 | len=  14 | PSN Sign In ID
+    .strings | 0x5E3E6 | len=  13 | PSN Online ID
+    .strings | 0x5E402 | len=  14 | PSN Account ID
+    .strings | 0x5E420 | len=  18 | PSN NP Environment
+    .strings | 0x5E446 | len=   7 | <empty>
+    .strings | 0x5E456 | len=  12 | {0} bits/sec
+    .strings | 0x5E470 | len=  18 | MacAddressToString
+    .strings | 0x5E496 | len=   8 | {0} secs
+    .strings | 0x5E4A8 | len=  23 | MOUNTED_BY_CURRENT_HOST
+    .strings | 0x5E4D8 | len=  10 | .ps5launch
+    .strings | 0x5E4EE | len=  55 | A .ps5launch file cannot be used with any other options
+    .strings | 0x5E564 | len=  42 | IPv6 Addresses are not currently supported
+    .strings | 0x5E5BA | len=  27 | Unrecognized address format
+    .strings | 0x5E5F8 | len=  10 | {0}{1:x8} 
+    .strings | 0x5E60E | len=   7 |  {0:x2}
+    .strings | 0x5E61E | len=   3 |    
+    .strings | 0x5E626 | len=   4 | {0}|
+    .strings | 0x5E630 | len=   8 | Target '
+    .strings | 0x5E642 | len=  20 | ' is not powered on!
+    .strings | 0x5E66C | len=  47 | Empty target list, please use the 'add' command
+    .strings | 0x5E6D0 | len=  33 | This command does not support '*'
+    .strings | 0x5E714 | len=  24 | No target found called '
+    .strings | 0x5E746 | len=  27 | Invalid number of arguments
+    .strings | 0x5E77E | len=  16 | Invalid Target: 
+    .strings | 0x5E7A0 | len=  25 | No matching Targets found
+    .strings | 0x5E7D4 | len=   4 | move
+    .strings | 0x5E7DE | len= 202 | Move a title between the internal file system, an external HDD, or M.2 SSD.  If the specified title ID has an associated patch or additional content, these will also be moved to the destination storage.
+    .strings | 0x5E974 | len= 119 | Operation not permitted because the title is running, game or save data is mounted, or moving the title is not allowed.
+    .strings | 0x5EA64 | len=  71 | The specified title is already installed on the destination hard drive.
+    .strings | 0x5EAF4 | len=   8 | EXTERNAL
+    .strings | 0x5EB06 | len=  20 | Unexpected storage: 
+    .strings | 0x5EB30 | len=   9 | PROTOCOL_
+    .strings | 0x5EB44 | len=  10 | {0} (secs)
+    .strings | 0x5EB5A | len=  27 | Querying Workspace Contents
+    .strings | 0x5EB92 | len=  26 | [INFO]: Specified filter '
+    .strings | 0x5EBC8 | len=  42 | ' did not match any files in the workspace
+    .strings | 0x5EC1E | len=  56 | Trying to pull directory into an existing file location.
+    .strings | 0x5EC90 | len=  37 | Path does not exist in the workspace:
+
+================================================================================
+[+] SCANNED SEGMENTS: .strings, seg000
+[+] TOTAL UTF-16LE STRINGS: 1150
